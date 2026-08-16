@@ -1,0 +1,223 @@
+fileFormatVersion: 2
+guid: 6bfdd5fc2cddbe1439fcf50164ce3969
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: Armature
+    100002: //RootNode
+    100004: Body
+    100006: Chest
+    100008: Fluff
+    100010: Head
+    100012: Hips
+    100014: L Arm
+    100016: L Arm.001
+    100018: L Ear
+    100020: L Ear Rot
+    100022: L Ear.001
+    100024: L Ear.002
+    100026: L Ear.003
+    100028: L Eye
+    100030: L Foot
+    100032: L Hand
+    100034: L Index
+    100036: L Index.001
+    100038: L Leg
+    100040: L Leg.001
+    100042: L Middle
+    100044: L Middle.001
+    100046: L Ring
+    100048: L Ring.001
+    100050: L Shoulder
+    100052: L Thumb
+    100054: L Thumb.001
+    100056: L Toes
+    100058: Neck
+    100060: R Arm
+    100062: R Arm.001
+    100064: R Ear
+    100066: R Ear Rot
+    100068: R Ear.001
+    100070: R Ear.002
+    100072: R Ear.003
+    100074: R Eye
+    100076: R Foot
+    100078: R Hand
+    100080: R Index
+    100082: R Index.001
+    100084: R Leg
+    100086: R Leg.001
+    100088: R Middle
+    100090: R Middle.001
+    100092: R Ring
+    100094: R Ring.001
+    100096: R Shoulder
+    100098: R Thumb
+    100100: R Thumb.001
+    100102: R Toes
+    100104: Spine
+    100106: Tail
+    100108: Tail Rot
+    100110: Tail.001
+    100112: Tail.002
+    100114: Tail.003
+    100116: Tail.004
+    100118: Tongue
+    100120: Tongue.001
+    400000: Armature
+    400002: //RootNode
+    400004: Body
+    400006: Chest
+    400008: Fluff
+    400010: Head
+    400012: Hips
+    400014: L Arm
+    400016: L Arm.001
+    400018: L Ear
+    400020: L Ear Rot
+    400022: L Ear.001
+    400024: L Ear.002
+    400026: L Ear.003
+    400028: L Eye
+    400030: L Foot
+    400032: L Hand
+    400034: L Index
+    400036: L Index.001
+    400038: L Leg
+    400040: L Leg.001
+    400042: L Middle
+    400044: L Middle.001
+    400046: L Ring
+    400048: L Ring.001
+    400050: L Shoulder
+    400052: L Thumb
+    400054: L Thumb.001
+    400056: L Toes
+    400058: Neck
+    400060: R Arm
+    400062: R Arm.001
+    400064: R Ear
+    400066: R Ear Rot
+    400068: R Ear.001
+    400070: R Ear.002
+    400072: R Ear.003
+    400074: R Eye
+    400076: R Foot
+    400078: R Hand
+    400080: R Index
+    400082: R Index.001
+    400084: R Leg
+    400086: R Leg.001
+    400088: R Middle
+    400090: R Middle.001
+    400092: R Ring
+    400094: R Ring.001
+    400096: R Shoulder
+    400098: R Thumb
+    400100: R Thumb.001
+    400102: R Toes
+    400104: Spine
+    400106: Tail
+    400108: Tail Rot
+    400110: Tail.001
+    400112: Tail.002
+    400114: Tail.003
+    400116: Tail.004
+    400118: Tongue
+    400120: Tongue.001
+    2100000: Body
+    2100002: eyes
+    2100004: Neck
+    2100006: eye expresstion
+    4300000: Body
+    4300002: Fluff
+    9500000: //RootNode
+    13700000: Body
+    13700002: Fluff
+    2186277476908879412: ImportLogs
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
