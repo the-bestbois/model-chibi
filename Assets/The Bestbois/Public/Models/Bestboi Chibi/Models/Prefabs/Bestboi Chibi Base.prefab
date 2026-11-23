@@ -2671,12 +2671,12 @@ MonoBehaviour:
     isDefault: 0
   - isEnabled: 0
     type: 4
-    animatorController: {fileID: 9100000, guid: 4485bd5c6aea29e48bf1428a18876fcc, type: 2}
+    animatorController: {fileID: 9100000, guid: 89c4ebfd666a9304c96b34b5ff429db3, type: 2}
     mask: {fileID: 0}
     isDefault: 0
   - isEnabled: 0
     type: 5
-    animatorController: {fileID: 9100000, guid: a5715184f2b3830499136e98180c650b, type: 2}
+    animatorController: {fileID: 9100000, guid: 51c6180a658494f0f9e0821aceec2297, type: 2}
     mask: {fileID: 0}
     isDefault: 0
   specialAnimationLayers:

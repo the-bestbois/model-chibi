@@ -618,7 +618,7 @@ AnimatorController:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Gestures 12.22
+  m_Name: Gestures
   serializedVersion: 5
   m_AnimatorParameters:
   - m_Name: Facial Gestures Disabled
@@ -2259,25 +2259,25 @@ AnimatorStateMachine:
   m_ChildStates:
   - serializedVersion: 1
     m_State: {fileID: 1102109127304796662}
-    m_Position: {x: 264, y: 48, z: 0}
+    m_Position: {x: 270, y: 30, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 1102821201540905380}
-    m_Position: {x: 588, y: 0, z: 0}
+    m_Position: {x: 590, y: 0, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 1102601313402101702}
-    m_Position: {x: 372, y: -144, z: 0}
+    m_Position: {x: 370, y: -120, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 1102468468861371174}
-    m_Position: {x: 408, y: 192, z: 0}
+    m_Position: {x: 500, y: 120, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 1102769761543418500}
-    m_Position: {x: 504, y: -96, z: 0}
+    m_Position: {x: 500, y: -60, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 1102729864255151554}
-    m_Position: {x: 588, y: 60, z: 0}
+    m_Position: {x: 590, y: 60, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 1102051821215007630}
-    m_Position: {x: 300, y: 240, z: 0}
+    m_Position: {x: 370, y: 180, z: 0}
   m_ChildStateMachines: []
   m_AnyStateTransitions: []
   m_EntryTransitions: []

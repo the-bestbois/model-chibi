@@ -260,8 +260,40 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: expressionsMenu
+      value: 
+      objectReference: {fileID: 11400000, guid: ece93ebe4f8d0c54a84037ac531fb790, type: 2}
+    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: expressionParameters
+      value: 
+      objectReference: {fileID: 11400000, guid: eb2fd6e8052a7c34ba44f2932ec98f71, type: 2}
+    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: baseAnimationLayers.Array.data[0].isDefault
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
       propertyPath: customEyeLookSettings.eyesLookingRight.right.y
       value: 0.1736483
+      objectReference: {fileID: 0}
+    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: specialAnimationLayers.Array.data[0].isDefault
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: specialAnimationLayers.Array.data[1].isDefault
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: baseAnimationLayers.Array.data[0].animatorController
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: specialAnimationLayers.Array.data[0].animatorController
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: specialAnimationLayers.Array.data[1].animatorController
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 3226863016676243243, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
       propertyPath: ShowMeshAndMaterialMergePreview
@@ -324,7 +356,8 @@ PrefabInstance:
       value: 100
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 7707551292380754793, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
       insertIndex: 3
