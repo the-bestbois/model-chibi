@@ -2579,8 +2579,8 @@ MonoBehaviour:
   portraitCameraRotationOffset: {x: 0, y: 1, z: 0, w: -0.00000004371139}
   networkIDs: []
   customExpressions: 1
-  expressionsMenu: {fileID: 11400000, guid: 0b0d3f5afd8faad469aaa03044c1fc5f, type: 2}
-  expressionParameters: {fileID: 11400000, guid: 16abb1cf82dc69146a06e73dfb8c2da4, type: 2}
+  expressionsMenu: {fileID: 11400000, guid: ece93ebe4f8d0c54a84037ac531fb790, type: 2}
+  expressionParameters: {fileID: 11400000, guid: eb2fd6e8052a7c34ba44f2932ec98f71, type: 2}
   enableEyeLook: 1
   customEyeLookSettings:
     eyeMovement:
@@ -2671,7 +2671,7 @@ MonoBehaviour:
     isDefault: 0
   - isEnabled: 0
     type: 4
-    animatorController: {fileID: 9100000, guid: 89c4ebfd666a9304c96b34b5ff429db3, type: 2}
+    animatorController: {fileID: 9100000, guid: 8c3bf842ff3902d1fad290560702c61e, type: 2}
     mask: {fileID: 0}
     isDefault: 0
   - isEnabled: 0
