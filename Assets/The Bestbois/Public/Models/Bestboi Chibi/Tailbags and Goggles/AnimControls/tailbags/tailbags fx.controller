@@ -9,7 +9,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: VF5_Pouch5
+    m_ConditionEvent: Tailbags/Pouch5
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 1089883231871103932}
@@ -109,7 +109,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: VF5_Pouch6
+    m_ConditionEvent: Tailbags/Pouch6
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 7743094872163977891}
@@ -134,7 +134,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: VF5_belt
+    m_ConditionEvent: Tailbags/Belt
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -5403017574971761996}
@@ -267,7 +267,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 2
-    m_ConditionEvent: VF5_Pouch5
+    m_ConditionEvent: Tailbags/Pouch5
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -2887561849193116024}
@@ -346,7 +346,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 2
-    m_ConditionEvent: VF5_Pouch3
+    m_ConditionEvent: Tailbags/Pouch3
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 1100239559033812482}
@@ -371,43 +371,43 @@ AnimatorController:
   m_Name: tailbags fx
   serializedVersion: 5
   m_AnimatorParameters:
-  - m_Name: VF5_Pouch1
+  - m_Name: Tailbags/Pouch1
     m_Type: 4
     m_DefaultFloat: 0
     m_DefaultInt: 0
     m_DefaultBool: 1
     m_Controller: {fileID: 0}
-  - m_Name: VF5_Pouch2
+  - m_Name: Tailbags/Pouch2
     m_Type: 4
     m_DefaultFloat: 0
     m_DefaultInt: 0
     m_DefaultBool: 1
     m_Controller: {fileID: 0}
-  - m_Name: VF5_Pouch3
+  - m_Name: Tailbags/Pouch3
     m_Type: 4
     m_DefaultFloat: 0
     m_DefaultInt: 0
     m_DefaultBool: 1
     m_Controller: {fileID: 0}
-  - m_Name: VF5_Pouch4
+  - m_Name: Tailbags/Pouch4
     m_Type: 4
     m_DefaultFloat: 0
     m_DefaultInt: 0
     m_DefaultBool: 1
     m_Controller: {fileID: 0}
-  - m_Name: VF5_Pouch5
+  - m_Name: Tailbags/Pouch5
     m_Type: 4
     m_DefaultFloat: 0
     m_DefaultInt: 0
     m_DefaultBool: 1
     m_Controller: {fileID: 0}
-  - m_Name: VF5_Pouch6
+  - m_Name: Tailbags/Pouch6
     m_Type: 4
     m_DefaultFloat: 0
     m_DefaultInt: 0
     m_DefaultBool: 1
     m_Controller: {fileID: 0}
-  - m_Name: VF5_belt
+  - m_Name: Tailbags/Belt
     m_Type: 4
     m_DefaultFloat: 0
     m_DefaultInt: 0
@@ -415,7 +415,7 @@ AnimatorController:
     m_Controller: {fileID: 0}
   m_AnimatorLayers:
   - serializedVersion: 5
-    m_Name: belt
+    m_Name: Belt
     m_StateMachine: {fileID: 2128063522369262628}
     m_Mask: {fileID: 0}
     m_Motions: []
@@ -648,7 +648,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 2
-    m_ConditionEvent: VF5_Pouch4
+    m_ConditionEvent: Tailbags/Pouch4
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -6104515892835700820}
@@ -727,7 +727,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: VF5_Pouch1
+    m_ConditionEvent: Tailbags/Pouch1
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -3727675919507765138}
@@ -752,7 +752,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: VF5_Pouch2
+    m_ConditionEvent: Tailbags/Pouch2
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 6813747408100009406}
@@ -775,7 +775,7 @@ AnimatorStateMachine:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: belt
+  m_Name: Belt
   m_ChildStates:
   - serializedVersion: 1
     m_State: {fileID: -5403017574971761996}
@@ -883,7 +883,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 2
-    m_ConditionEvent: VF5_Pouch1
+    m_ConditionEvent: Tailbags/Pouch1
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 2193994673572837615}
@@ -960,7 +960,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: VF5_Pouch4
+    m_ConditionEvent: Tailbags/Pouch4
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 3336004204649120384}
@@ -1012,7 +1012,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 2
-    m_ConditionEvent: VF5_Pouch6
+    m_ConditionEvent: Tailbags/Pouch6
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 2657186665074460334}
@@ -1037,7 +1037,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 2
-    m_ConditionEvent: VF5_Pouch2
+    m_ConditionEvent: Tailbags/Pouch2
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -5977832436213502904}
@@ -1089,7 +1089,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 2
-    m_ConditionEvent: VF5_belt
+    m_ConditionEvent: Tailbags/Belt
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: -4297547035776929844}
@@ -1139,7 +1139,7 @@ AnimatorStateTransition:
   m_Name: 
   m_Conditions:
   - m_ConditionMode: 1
-    m_ConditionEvent: VF5_Pouch3
+    m_ConditionEvent: Tailbags/Pouch3
     m_EventTreshold: 0
   m_DstStateMachine: {fileID: 0}
   m_DstState: {fileID: 6331818752290645556}

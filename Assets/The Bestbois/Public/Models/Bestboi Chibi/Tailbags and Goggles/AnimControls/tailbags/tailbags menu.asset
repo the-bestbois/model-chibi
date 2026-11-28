@@ -18,7 +18,7 @@ MonoBehaviour:
     icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
     type: 102
     parameter:
-      name: VF5_belt
+      name: Tailbags/Belt
     value: 1
     style: 0
     subMenu: {fileID: 0}
@@ -28,7 +28,7 @@ MonoBehaviour:
     icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
     type: 102
     parameter:
-      name: VF5_Pouch1
+      name: Tailbags/Pouch1
     value: 1
     style: 0
     subMenu: {fileID: 0}
@@ -38,7 +38,7 @@ MonoBehaviour:
     icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
     type: 102
     parameter:
-      name: VF5_Pouch2
+      name: Tailbags/Pouch2
     value: 1
     style: 0
     subMenu: {fileID: 0}
@@ -48,7 +48,7 @@ MonoBehaviour:
     icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
     type: 102
     parameter:
-      name: VF5_Pouch3
+      name: Tailbags/Pouch3
     value: 1
     style: 0
     subMenu: {fileID: 0}
@@ -58,7 +58,7 @@ MonoBehaviour:
     icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
     type: 102
     parameter:
-      name: VF5_Pouch4
+      name: Tailbags/Pouch4
     value: 1
     style: 0
     subMenu: {fileID: 0}
@@ -68,7 +68,7 @@ MonoBehaviour:
     icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
     type: 102
     parameter:
-      name: VF5_Pouch5
+      name: Tailbags/Pouch5
     value: 1
     style: 0
     subMenu: {fileID: 0}
@@ -78,7 +78,7 @@ MonoBehaviour:
     icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
     type: 102
     parameter:
-      name: VF5_Pouch6
+      name: Tailbags/Pouch6
     value: 1
     style: 0
     subMenu: {fileID: 0}

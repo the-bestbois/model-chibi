@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   isEmpty: 0
   parameters:
-  - name: VF5_Pouch1
+  - name: Tailbags/Pouch1
     valueType: 2
     saved: 1
     defaultValue: 1
@@ -23,7 +23,7 @@ MonoBehaviour:
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0
-  - name: VF5_Pouch2
+  - name: Tailbags/Pouch2
     valueType: 2
     saved: 1
     defaultValue: 1
@@ -32,7 +32,7 @@ MonoBehaviour:
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0
-  - name: VF5_Pouch3
+  - name: Tailbags/Pouch3
     valueType: 2
     saved: 1
     defaultValue: 1
@@ -41,7 +41,7 @@ MonoBehaviour:
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0
-  - name: VF5_Pouch4
+  - name: Tailbags/Pouch4
     valueType: 2
     saved: 1
     defaultValue: 1
@@ -50,7 +50,7 @@ MonoBehaviour:
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0
-  - name: VF5_Pouch5
+  - name: Tailbags/Pouch5
     valueType: 2
     saved: 1
     defaultValue: 1
@@ -59,7 +59,7 @@ MonoBehaviour:
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0
-  - name: VF5_Pouch6
+  - name: Tailbags/Pouch6
     valueType: 2
     saved: 1
     defaultValue: 1
@@ -68,7 +68,7 @@ MonoBehaviour:
     useCustomLerpDuration: 0
     customLerpDuration: 0
     flippedRepresentation: 0
-  - name: VF5_belt
+  - name: Tailbags/Belt
     valueType: 2
     saved: 1
     defaultValue: 0
