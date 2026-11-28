@@ -58,7 +58,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: bc332666e49b6a94d88da4ce2ac6863f, type: 3}
       propertyPath: m_Name
-      value: TailBags 1
+      value: TailBags
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -120,7 +120,7 @@ MonoBehaviour:
             fileID: 0
             guid: 
             id: 135669f18c3e04b498e99aa971a1915d|Assets/The Bestbois/Public/Models/Bestboi
-              Chibi/Tail Bags and Goggles/Expressions and FX/tailbags/tailbags fx.controller
+              Chibi/Tailbags and Goggles/AnimControls/tailbags/tailbags fx.controller
             objRef: {fileID: 9100000, guid: 135669f18c3e04b498e99aa971a1915d, type: 2}
           type: 5
         menus:
@@ -129,7 +129,7 @@ MonoBehaviour:
             fileID: 0
             guid: 
             id: 18a194c3b5c3f824e8073d00e0cf3058|Assets/The Bestbois/Public/Models/Bestboi
-              Chibi/Tail Bags and Goggles/Expressions and FX/tailbags/tailbags menu.asset
+              Chibi/Tailbags and Goggles/AnimControls/tailbags/tailbags menu.asset
             objRef: {fileID: 11400000, guid: 18a194c3b5c3f824e8073d00e0cf3058, type: 2}
           prefix: Accessories/Tailbags
         prms:
@@ -138,7 +138,7 @@ MonoBehaviour:
             fileID: 0
             guid: 
             id: 74ea16972bb680f4288208f641f58337|Assets/The Bestbois/Public/Models/Bestboi
-              Chibi/Tail Bags and Goggles/Expressions and FX/tailbags/tailbags params.asset
+              Chibi/Tailbags and Goggles/AnimControls/tailbags/tailbags params.asset
             objRef: {fileID: 11400000, guid: 74ea16972bb680f4288208f641f58337, type: 2}
         smoothedPrms: []
         globalParams: []
