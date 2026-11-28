@@ -1632,7 +1632,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1085030643001816604}
   m_Layer: 0
-  m_Name: Tail Rot
+  m_Name: Tail root
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -331,6 +331,10 @@ PrefabInstance:
       propertyPath: m_Bones.Array.data[3]
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 4820413300470726957, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: m_Name
+      value: Tail root
+      objectReference: {fileID: 0}
     - target: {fileID: 6880058962460690729, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
       propertyPath: m_IsActive
       value: 1
