@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Parameters: {fileID: 0}
   controls:
-  - name: Goggles
+  - name: Enable
     icon: {fileID: 0}
     type: 102
     parameter:

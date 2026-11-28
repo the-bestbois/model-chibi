@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
   m_Name: tailbags menu
   m_EditorClassIdentifier: 
-  Parameters: {fileID: 0}
+  Parameters: {fileID: 11400000, guid: 74ea16972bb680f4288208f641f58337, type: 2}
   controls:
   - name: Belt
     icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
@@ -24,13 +24,63 @@ MonoBehaviour:
     subMenu: {fileID: 0}
     subParameters: []
     labels: []
-  - name: Pouches
-    icon: {fileID: 0}
-    type: 103
+  - name: Pouch 1
+    icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
+    type: 102
     parameter:
-      name: 
+      name: VF5_Pouch1
     value: 1
     style: 0
-    subMenu: {fileID: 11400000, guid: 4655b28404fe7a6428788c7a3b2f0d17, type: 2}
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Pouch 2
+    icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
+    type: 102
+    parameter:
+      name: VF5_Pouch2
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Pouch 3
+    icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
+    type: 102
+    parameter:
+      name: VF5_Pouch3
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Pouch 4
+    icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
+    type: 102
+    parameter:
+      name: VF5_Pouch4
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Pouch 5
+    icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
+    type: 102
+    parameter:
+      name: VF5_Pouch5
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Pouch 6
+    icon: {fileID: 2800000, guid: d4be5cba286305b4bb012cc8210b9145, type: 3}
+    type: 102
+    parameter:
+      name: VF5_Pouch6
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
     subParameters: []
     labels: []

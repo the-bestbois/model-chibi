@@ -138,13 +138,13 @@ MonoBehaviour:
   networkIDs: []
   customExpressions: 1
   expressionsMenu: {fileID: 11400000, guid: 0b0d3f5afd8faad469aaa03044c1fc5f, type: 2}
-  expressionParameters: {fileID: 11400000, guid: 16abb1cf82dc69146a06e73dfb8c2da4,
-    type: 2}
+  expressionParameters: {fileID: 11400000, guid: 16abb1cf82dc69146a06e73dfb8c2da4, type: 2}
   enableEyeLook: 1
   customEyeLookSettings:
     eyeMovement:
       confidence: 0.6
       excitement: 0.3
+    eyeGazeMode: 0
     leftEye: {fileID: 8690799327432497453}
     rightEye: {fileID: 8754807625616784747}
     eyesLookingStraight:
@@ -166,7 +166,7 @@ MonoBehaviour:
     eyesLookingRight:
       linked: 0
       left: {x: 0, y: 0.08715569, z: 0, w: 0.9961947}
-      right: {x: 0, y: 0.17364827, z: 0, w: 0.9848077}
+      right: {x: 0, y: 0.1736483, z: 0, w: 0.9848077}
     eyelidType: 2
     upperLeftEyelid: {fileID: 0}
     upperRightEyelid: {fileID: 0}
@@ -214,8 +214,7 @@ MonoBehaviour:
   baseAnimationLayers:
   - isEnabled: 0
     type: 0
-    animatorController: {fileID: 9100000, guid: bde5983a4f3eaa149ba18853e5bf4c4c,
-      type: 2}
+    animatorController: {fileID: 9100000, guid: bde5983a4f3eaa149ba18853e5bf4c4c, type: 2}
     mask: {fileID: 0}
     isDefault: 0
   - isEnabled: 0
@@ -225,33 +224,28 @@ MonoBehaviour:
     isDefault: 1
   - isEnabled: 0
     type: 3
-    animatorController: {fileID: 9100000, guid: 53450e6fb34d74a49bfc46b3be78aa51,
-      type: 2}
+    animatorController: {fileID: 9100000, guid: 53450e6fb34d74a49bfc46b3be78aa51, type: 2}
     mask: {fileID: 31900000, guid: b2b8bad9583e56a46a3e21795e96ad92, type: 2}
     isDefault: 0
   - isEnabled: 0
     type: 4
-    animatorController: {fileID: 9100000, guid: 4485bd5c6aea29e48bf1428a18876fcc,
-      type: 2}
+    animatorController: {fileID: 9100000, guid: 4485bd5c6aea29e48bf1428a18876fcc, type: 2}
     mask: {fileID: 0}
     isDefault: 0
   - isEnabled: 0
     type: 5
-    animatorController: {fileID: 9100000, guid: a5715184f2b3830499136e98180c650b,
-      type: 2}
+    animatorController: {fileID: 9100000, guid: a5715184f2b3830499136e98180c650b, type: 2}
     mask: {fileID: 0}
     isDefault: 0
   specialAnimationLayers:
   - isEnabled: 0
     type: 6
-    animatorController: {fileID: 9100000, guid: 22aa2a9fb13faf540afa2a5c86efd0c4,
-      type: 2}
+    animatorController: {fileID: 9100000, guid: 22aa2a9fb13faf540afa2a5c86efd0c4, type: 2}
     mask: {fileID: 0}
     isDefault: 0
   - isEnabled: 0
     type: 7
-    animatorController: {fileID: 9100000, guid: c6e2190827640e144938baadbf01ee8e,
-      type: 2}
+    animatorController: {fileID: 9100000, guid: c6e2190827640e144938baadbf01ee8e, type: 2}
     mask: {fileID: 0}
     isDefault: 0
   - isEnabled: 0
@@ -1237,6 +1231,13 @@ MonoBehaviour:
     height: 0
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
+  enableFaceTracking: 0
+  useAllTrackingKeys: 0
+  faceTrackingMeshes: []
+  faceTrackingBlendshapesSetList: []
+  faceTrackingParameterBehaviors: []
+  visemeDampenMode: 0
+  visemeDampenAmount: 0
 --- !u!114 &98574018219620953
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1268,8 +1269,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   version: 3
-  unityVersion: 2022.3.6f1
-  vrcfuryVersion: 1.782.0
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1496.0
   somethingIsBroken: 0
   config:
     features: []
@@ -1295,8 +1296,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   version: 3
-  unityVersion: 2022.3.6f1
-  vrcfuryVersion: 1.782.0
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1496.0
   somethingIsBroken: 0
   config:
     features: []
@@ -1322,8 +1323,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   version: 3
-  unityVersion: 2022.3.6f1
-  vrcfuryVersion: 1.782.0
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1496.0
   somethingIsBroken: 0
   config:
     features: []
@@ -1351,7 +1352,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   settings:
-    OptimizeOnUpload: 1
+    ApplyOnUpload: 1
     WritePropertiesAsStaticValues: 1
     MergeSkinnedMeshes: 1
     MergeSkinnedMeshesWithShaderToggle: 1
@@ -1359,22 +1360,23 @@ MonoBehaviour:
     NaNimationAllow3BoneSkinning: 1
     MergeSkinnedMeshesSeparatedByDefaultEnabledState: 1
     MergeStaticMeshesAsSkinned: 1
+    AllowMeshDataDuplication: 0
     MergeDifferentPropertyMaterials: 1
     MergeSameDimensionTextures: 1
     MergeMainTex: 1
-    MergeBackFaceCullingWithCullingOff: 1
     OptimizeFXLayer: 1
     CombineApproximateMotionTimeAnimations: 1
+    DeleteUnusedAnimatorParameters: 1
     DisablePhysBonesWhenUnused: 1
     MergeSameRatioBlendShapes: 1
-    KeepMMDBlendShapes: 1
+    MMDCompatibility: 1
     DeleteUnusedComponents: 1
     DeleteUnusedGameObjects: 1
     UseRingFingerAsFootCollider: 0
-    ProfileTimeUsed: 1
   DoAutoSettings: 0
   ShowExcludedTransforms: 0
   ExcludeTransforms: []
+  ExcludeTransformChildren: 
   ShowMeshAndMaterialMergePreview: 1
   ShowFXLayerMergeResults: 1
   ShowDebugInfo: 0
@@ -1386,8 +1388,10 @@ MonoBehaviour:
   DebugShowMeshesThatCantMergeNaNimationCausedByAnimations: 1
   DebugShowLockedInMaterials: 1
   DebugShowUnlockedMaterials: 1
+  DebugShowUnlockedMaterialsWithRenameAnimated: 1
   DebugShowPenetrators: 1
   DebugShowMergeableBlendShapes: 1
+  DebugShowFaceTracking: 1
   DebugShowBoneWeightStats: 1
   DebugShowPhysBoneDependencies: 1
   DebugShowUnusedComponents: 1
@@ -1396,6 +1400,7 @@ MonoBehaviour:
   DebugShowAnimatedMaterialPropertyPaths: 1
   DebugShowGameObjectsWithToggle: 1
   DebugShowUnmovingBones: 0
+  DebugShowMaterialContacts: 1
 --- !u!1 &192116386997386571
 GameObject:
   m_ObjectHideFlags: 0
@@ -1833,6 +1838,7 @@ MonoBehaviour:
   integrationType: 1
   rootTransform: {fileID: 8185116385967564362}
   ignoreTransforms: []
+  ignoreOtherPhysBones: 0
   endpointPosition: {x: 0, y: 0.0006545, z: 0}
   multiChildType: 0
   pull: 0.034
@@ -1882,6 +1888,7 @@ MonoBehaviour:
   collisionFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   radius: 0.00074800005
   radiusCurve:
     serializedVersion: 2
@@ -1982,10 +1989,12 @@ MonoBehaviour:
   grabFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   allowPosing: 1
   poseFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   snapToHand: 0
   grabMovement: 0.5
   maxStretch: 1.36
@@ -2089,6 +2098,7 @@ MonoBehaviour:
   integrationType: 1
   rootTransform: {fileID: 2156847776527355302}
   ignoreTransforms: []
+  ignoreOtherPhysBones: 0
   endpointPosition: {x: 0, y: 0.0006545, z: 0}
   multiChildType: 0
   pull: 0.034
@@ -2138,6 +2148,7 @@ MonoBehaviour:
   collisionFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   radius: 0.00074800005
   radiusCurve:
     serializedVersion: 2
@@ -2238,10 +2249,12 @@ MonoBehaviour:
   grabFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   allowPosing: 1
   poseFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   snapToHand: 0
   grabMovement: 0.5
   maxStretch: 1.36
@@ -2345,6 +2358,7 @@ MonoBehaviour:
   integrationType: 1
   rootTransform: {fileID: 7002013223361829172}
   ignoreTransforms: []
+  ignoreOtherPhysBones: 0
   endpointPosition: {x: 0, y: 0, z: 0}
   multiChildType: 0
   pull: 0.034
@@ -2394,6 +2408,7 @@ MonoBehaviour:
   collisionFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   radius: 0.0012155
   radiusCurve:
     serializedVersion: 2
@@ -2495,10 +2510,12 @@ MonoBehaviour:
   grabFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   allowPosing: 1
   poseFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   snapToHand: 0
   grabMovement: 0.5
   maxStretch: 0
@@ -2619,6 +2636,7 @@ MonoBehaviour:
   integrationType: 1
   rootTransform: {fileID: 5814372848608447773}
   ignoreTransforms: []
+  ignoreOtherPhysBones: 0
   endpointPosition: {x: 0, y: 0, z: 0}
   multiChildType: 0
   pull: 0.034
@@ -2668,6 +2686,7 @@ MonoBehaviour:
   collisionFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   radius: 0.0001309
   radiusCurve:
     serializedVersion: 2
@@ -2714,10 +2733,12 @@ MonoBehaviour:
   grabFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   allowPosing: 1
   poseFilter:
     allowSelf: 1
     allowOthers: 1
+    contentTypes: -1
   snapToHand: 0
   grabMovement: 0.5
   maxStretch: 5
@@ -3769,8 +3790,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6296362580978017802}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.000000063329935, y: 0.00000045262271, z: -0.000000074505785,
-    w: 1}
+  m_LocalRotation: {x: 0.000000063329935, y: 0.00000045262271, z: -0.000000074505785, w: 1}
   m_LocalPosition: {x: -8.0093737e-10, y: 0.00033854123, z: 0.0000000054948033}
   m_LocalScale: {x: 1.0000005, y: 1.0000001, z: 0.9999998}
   m_ConstrainProportionsScale: 0
@@ -4055,8 +4075,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7626564233450680189}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.00000044889765, y: -0.00000045821093, z: 0.00000015087431,
-    w: 1}
+  m_LocalRotation: {x: -0.00000044889765, y: -0.00000045821093, z: 0.00000015087431, w: 1}
   m_LocalPosition: {x: 5.401671e-10, y: 0.00032378174, z: 6.3329936e-10}
   m_LocalScale: {x: 0.9999995, y: 0.99999976, z: 0.99999946}
   m_ConstrainProportionsScale: 0
@@ -4147,6 +4166,11 @@ MonoBehaviour:
   position: {x: 0, y: 0, z: 0}
   rotation: {x: 0.70710677, y: 0, z: 0, w: 0.70710677}
   bonesAsSpheres: 0
+  globalCollision: 0
+  globalCollisionAllowSelf: 1
+  globalCollisionAllowOthers: 1
+  globalCollisionFlags: 0
+  _globalCollisionSerializationVersion: 1
 --- !u!1 &7885738974143016985
 GameObject:
   m_ObjectHideFlags: 0
@@ -4171,8 +4195,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7885738974143016985}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.06267577, y: -0.0000000070397155, z: 0.0000000024426787,
-    w: 0.99803394}
+  m_LocalRotation: {x: 0.06267577, y: -0.0000000070397155, z: 0.0000000024426787, w: 0.99803394}
   m_LocalPosition: {x: -2.8210093e-18, y: 0.00030714108, z: 9.685754e-10}
   m_LocalScale: {x: 1.0000001, y: 0.9999999, z: 0.9999999}
   m_ConstrainProportionsScale: 0
@@ -4520,8 +4543,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9009661467474654928}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.000000108033376, y: -0.00000051781524, z: 0.00000007823107,
-    w: 1}
+  m_LocalRotation: {x: -0.000000108033376, y: -0.00000051781524, z: 0.00000007823107, w: 1}
   m_LocalPosition: {x: 0.000000009723007, y: 0.0003237949, z: -0.000000022388994}
   m_LocalScale: {x: 1.0000002, y: 1.0000004, z: 1.0000004}
   m_ConstrainProportionsScale: 0

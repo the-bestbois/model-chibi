@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 8974129990308711622}
   - component: {fileID: 4018359180921648632}
   - component: {fileID: 5431111247187070483}
+  - component: {fileID: 3574831611264180210}
   m_Layer: 0
   m_Name: Goggles
   m_TagString: Untagged
@@ -121,7 +122,8 @@ MonoBehaviour:
             version: 1
             fileID: 9100000
             guid: 5ad97f18537ef47439daa1d2073740d9
-            id: 5ad97f18537ef47439daa1d2073740d9:9100000
+            id: 5ad97f18537ef47439daa1d2073740d9|Assets/The Bestbois/Public/Models/Bestboi
+              Chibi/Tail Bags and Goggles/Expressions and FX/goggles/goggles fx.controller
             objRef: {fileID: 9100000, guid: 5ad97f18537ef47439daa1d2073740d9, type: 2}
           type: 5
         menus:
@@ -129,15 +131,17 @@ MonoBehaviour:
             version: 1
             fileID: 11400000
             guid: cc2451e50c31fd84da2cae8204d1351f
-            id: cc2451e50c31fd84da2cae8204d1351f:11400000
+            id: cc2451e50c31fd84da2cae8204d1351f|Assets/The Bestbois/Public/Models/Bestboi
+              Chibi/Tail Bags and Goggles/Expressions and FX/goggles/goggles menu.asset
             objRef: {fileID: 11400000, guid: cc2451e50c31fd84da2cae8204d1351f, type: 2}
-          prefix: Toggles
+          prefix: Accessories/Goggles
         prms:
         - parameters:
             version: 1
             fileID: 11400000
             guid: 872521999eaac5d47949863c2a841588
-            id: 872521999eaac5d47949863c2a841588:11400000
+            id: 872521999eaac5d47949863c2a841588|Assets/The Bestbois/Public/Models/Bestboi
+              Chibi/Tail Bags and Goggles/Expressions and FX/goggles/goggles params.asset
             objRef: {fileID: 11400000, guid: 872521999eaac5d47949863c2a841588, type: 2}
         smoothedPrms: []
         globalParams: []
@@ -179,3 +183,57 @@ MonoBehaviour:
         removePrefixes: []
         addPrefix: 
         useSecurityForToggle: 0
+--- !u!114 &3574831611264180210
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 149282324552371592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1496.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 4480189470961827985
+  references:
+    version: 2
+    RefIds:
+    - rid: 4480189470961827985
+      type: {class: ArmatureLink, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 7
+        propBone: {fileID: 149282324552371592}
+        linkTo:
+        - useBone: 1
+          bone: 10
+          useObj: 0
+          obj: {fileID: 0}
+          offset: 
+        removeBoneSuffix: 
+        removeParentConstraints: 1
+        forceMergedName: 
+        forceOneWorldScale: 0
+        recursive: 0
+        alignPosition: 0
+        alignRotation: 0
+        alignScale: 0
+        autoScaleFactor: 1
+        scalingFactorPowersOf10Only: 1
+        skinRewriteScalingFactor: 1
+        useOptimizedUpload: 0
+        useBoneMerging: 0
+        keepBoneOffsets: 0
+        physbonesOnAvatarBones: 0
+        boneOnAvatar: 0
+        bonePathOnAvatar: 
+        fallbackBones: 
+        keepBoneOffsets2: 0
+        linkMode: 4

@@ -179,6 +179,34 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
+      propertyPath: m_DirtyAABB
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
+      propertyPath: m_AABB.m_Center.x
+      value: 0.00029720453
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
+      propertyPath: m_AABB.m_Center.y
+      value: 0.00043542671
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
+      propertyPath: m_AABB.m_Center.z
+      value: 0.013394859
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
+      propertyPath: m_AABB.m_Extent.x
+      value: 0.0020879407
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
+      propertyPath: m_AABB.m_Extent.y
+      value: 0.0038715163
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
+      propertyPath: m_AABB.m_Extent.z
+      value: 0.0030116388
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -260,14 +288,6 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: expressionsMenu
-      value: 
-      objectReference: {fileID: 11400000, guid: ece93ebe4f8d0c54a84037ac531fb790, type: 2}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: expressionParameters
-      value: 
-      objectReference: {fileID: 11400000, guid: eb2fd6e8052a7c34ba44f2932ec98f71, type: 2}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
       propertyPath: baseAnimationLayers.Array.data[0].isDefault
       value: 1
       objectReference: {fileID: 0}
@@ -295,6 +315,10 @@ PrefabInstance:
       propertyPath: specialAnimationLayers.Array.data[1].animatorController
       value: 
       objectReference: {fileID: 0}
+    - target: {fileID: 2713734238711892892, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: m_Name
+      value: TailBags (broken as fuck)
+      objectReference: {fileID: 0}
     - target: {fileID: 3226863016676243243, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
       propertyPath: ShowMeshAndMaterialMergePreview
       value: 1
@@ -302,6 +326,18 @@ PrefabInstance:
     - target: {fileID: 3226863016676243243, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
       propertyPath: settings.UseRingFingerAsFootCollider
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4245633855127577663, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: m_Bones.Array.data[3]
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6880058962460690729, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7007625137045121302, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: m_Name
+      value: Tail
       objectReference: {fileID: 0}
     - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -351,6 +387,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bestboi Chibi Base
       objectReference: {fileID: 0}
+    - target: {fileID: 7686710209552953689, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: m_BlendShapeWeights.Array.data[0]
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7686710209552953689, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: m_BlendShapeWeights.Array.data[1]
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8133625302297460254, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: m_BlendShapeWeights.Array.data[23]
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8133625302297460254, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+      propertyPath: m_BlendShapeWeights.Array.data[24]
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8133625302297460254, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
       propertyPath: m_BlendShapeWeights.Array.data[28]
       value: 100
@@ -358,6 +410,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 7707551292380754793, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+    - {fileID: 7645865886665269017, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
+    - {fileID: 2713734238711892892, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
       insertIndex: 3
@@ -431,6 +485,34 @@ PrefabInstance:
     - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
+      propertyPath: m_DirtyAABB
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
+      propertyPath: m_AABB.m_Center.x
+      value: 0.00006558251
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
+      propertyPath: m_AABB.m_Center.y
+      value: -0.0005932647
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
+      propertyPath: m_AABB.m_Center.z
+      value: 0.013599741
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
+      propertyPath: m_AABB.m_Extent.x
+      value: 0.0017453802
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
+      propertyPath: m_AABB.m_Extent.y
+      value: 0.003541531
+      objectReference: {fileID: 0}
+    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
+      propertyPath: m_AABB.m_Extent.z
+      value: 0.0025613857
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
