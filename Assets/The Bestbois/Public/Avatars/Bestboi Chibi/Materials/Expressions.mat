@@ -3842,7 +3842,7 @@ Material:
     - m_end_voronoiRandom: 0
     - m_lightingCategory: 0
     - m_lightingOptions: 1
-    - m_mainCategory: 0
+    - m_mainCategory: 1
     - m_mainOptions: 0
     - m_modifierCategory: 0
     - m_outlineOptions: 0
