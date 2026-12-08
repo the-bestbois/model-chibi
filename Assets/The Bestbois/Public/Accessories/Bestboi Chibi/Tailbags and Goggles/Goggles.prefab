@@ -122,8 +122,9 @@ MonoBehaviour:
             version: 1
             fileID: 9100000
             guid: 5ad97f18537ef47439daa1d2073740d9
-            id: 5ad97f18537ef47439daa1d2073740d9|Assets/The Bestbois/Public/Models/Bestboi
-              Chibi/Tailbags and Goggles/AnimControls/goggles/goggles fx.controller
+            id: 5ad97f18537ef47439daa1d2073740d9|Assets/The Bestbois/Public/Accessories/Bestboi
+              Chibi/Tailbags and Goggles/Animations/Controllers/AnimControls/goggles/goggles
+              fx.controller
             objRef: {fileID: 9100000, guid: 5ad97f18537ef47439daa1d2073740d9, type: 2}
           type: 5
         menus:
@@ -131,8 +132,9 @@ MonoBehaviour:
             version: 1
             fileID: 11400000
             guid: cc2451e50c31fd84da2cae8204d1351f
-            id: cc2451e50c31fd84da2cae8204d1351f|Assets/The Bestbois/Public/Models/Bestboi
-              Chibi/Tailbags and Goggles/AnimControls/goggles/goggles menu.asset
+            id: cc2451e50c31fd84da2cae8204d1351f|Assets/The Bestbois/Public/Accessories/Bestboi
+              Chibi/Tailbags and Goggles/Animations/Controllers/AnimControls/goggles/goggles
+              menu.asset
             objRef: {fileID: 11400000, guid: cc2451e50c31fd84da2cae8204d1351f, type: 2}
           prefix: Accessories/Goggles
         prms:
@@ -140,8 +142,9 @@ MonoBehaviour:
             version: 1
             fileID: 11400000
             guid: 872521999eaac5d47949863c2a841588
-            id: 872521999eaac5d47949863c2a841588|Assets/The Bestbois/Public/Models/Bestboi
-              Chibi/Tailbags and Goggles/AnimControls/goggles/goggles params.asset
+            id: 872521999eaac5d47949863c2a841588|Assets/The Bestbois/Public/Accessories/Bestboi
+              Chibi/Tailbags and Goggles/Animations/Controllers/AnimControls/goggles/goggles
+              params.asset
             objRef: {fileID: 11400000, guid: 872521999eaac5d47949863c2a841588, type: 2}
         smoothedPrms: []
         globalParams: []

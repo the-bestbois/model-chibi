@@ -122,8 +122,9 @@ MonoBehaviour:
             version: 1
             fileID: 0
             guid: 
-            id: 135669f18c3e04b498e99aa971a1915d|Assets/The Bestbois/Public/Models/Bestboi
-              Chibi/Tailbags and Goggles/AnimControls/tailbags/tailbags fx.controller
+            id: 135669f18c3e04b498e99aa971a1915d|Assets/The Bestbois/Public/Accessories/Bestboi
+              Chibi/Tailbags and Goggles/Animations/Controllers/AnimControls/tailbags/tailbags
+              fx.controller
             objRef: {fileID: 9100000, guid: 135669f18c3e04b498e99aa971a1915d, type: 2}
           type: 5
         menus:
@@ -131,8 +132,9 @@ MonoBehaviour:
             version: 1
             fileID: 0
             guid: 
-            id: 18a194c3b5c3f824e8073d00e0cf3058|Assets/The Bestbois/Public/Models/Bestboi
-              Chibi/Tailbags and Goggles/AnimControls/tailbags/tailbags menu.asset
+            id: 18a194c3b5c3f824e8073d00e0cf3058|Assets/The Bestbois/Public/Accessories/Bestboi
+              Chibi/Tailbags and Goggles/Animations/Controllers/AnimControls/tailbags/tailbags
+              menu.asset
             objRef: {fileID: 11400000, guid: 18a194c3b5c3f824e8073d00e0cf3058, type: 2}
           prefix: Accessories/Tailbags
         prms:
@@ -140,8 +142,9 @@ MonoBehaviour:
             version: 1
             fileID: 0
             guid: 
-            id: 74ea16972bb680f4288208f641f58337|Assets/The Bestbois/Public/Models/Bestboi
-              Chibi/Tailbags and Goggles/AnimControls/tailbags/tailbags params.asset
+            id: 74ea16972bb680f4288208f641f58337|Assets/The Bestbois/Public/Accessories/Bestboi
+              Chibi/Tailbags and Goggles/Animations/Controllers/AnimControls/tailbags/tailbags
+              params.asset
             objRef: {fileID: 11400000, guid: 74ea16972bb680f4288208f641f58337, type: 2}
         smoothedPrms: []
         globalParams: []
@@ -327,7 +330,7 @@ MonoBehaviour:
           version: 1
           fileID: 0
           guid: 
-          id: 5194140288ae3b7708d376a974a723c0|Assets/The Bestbois/Public/Models/Bestboi
+          id: 5194140288ae3b7708d376a974a723c0|Assets/The Bestbois/Public/Avatars/Bestboi
             Chibi/Animations/Icons/accesory_bags.png
           objRef: {fileID: 2800000, guid: 5194140288ae3b7708d376a974a723c0, type: 3}
 --- !u!137 &6773588772653274980 stripped
