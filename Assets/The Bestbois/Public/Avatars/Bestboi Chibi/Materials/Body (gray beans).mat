@@ -7,7 +7,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Body pinkbeans
+  m_Name: Body (gray beans)
   m_Shader: {fileID: 4800000, guid: 034460dc851505a42baca2ba6514f9f0, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -21,10 +21,12 @@ Material:
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 1
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: 2010
+  m_CustomRenderQueue: 2000
   stringTagMap:
-    OptimizedShaderFolder: Body pinkbeans-f08dd16d
-    OriginalShader: ".poiyomi/\u2022 Poiyomi Toon \u2022"
+    OptimizedShaderFolder: Body graybeans-c3e42b65
+    OriginalKeywords: VIGNETTE_MASKED _LIGHTINGMODE_TEXTURERAMP _RIM2STYLE_POIYOMI
+      _RIMSTYLE_POIYOMI _STOCHASTICMODE_DELIOT_HEITZ
+    OriginalShader: .poiyomi/Poiyomi 8.1/Poiyomi Toon
   disabledShaderPasses: []
   m_LockedProperties: 
   m_SavedProperties:
@@ -387,7 +389,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: 4d5a140ab79c01745b8a860f77eb7666, type: 3}
+        m_Texture: {fileID: 2800000, guid: a092fa6b199a0384da2406fe89241c4f, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Matcap:
@@ -2309,7 +2311,7 @@ Material:
     - _LightingCalculationType: 0
     - _LightingCap: 1
     - _LightingCapEnabled: 0
-    - _LightingCastedShadows: 1
+    - _LightingCastedShadows: 0
     - _LightingColorMode: 0
     - _LightingDebugVisualize: 0
     - _LightingDetailShadowMapsUV: 0
@@ -2709,7 +2711,7 @@ Material:
     - _OutlineDstBlendAlpha: 0
     - _OutlineEmission: 0
     - _OutlineEmissionAnimated: 0
-    - _OutlineExpansionMode: 2
+    - _OutlineExpansionMode: 1
     - _OutlineFadeDistanceAnimated: 0
     - _OutlineFixWidth: 0.5
     - _OutlineFixedSize: 1
@@ -3680,12 +3682,11 @@ Material:
     - g_start_hextile: 0
     - m_AudioLinkCategory: 0
     - m_LockingInfo: 0
-    - m_OutlineCategory: 0
+    - m_OutlineCategory: 1
     - m_ParallaxMap: 0
     - m_Patreon: 0
     - m_PostProcessing: 0
     - m_Special_Effects: 0
-    - m_StencilPassOptions: 0
     - m_end_ALDecalSpectrum: 0
     - m_end_ALVolumeColor: 0
     - m_end_Alpha: 0
@@ -3883,7 +3884,7 @@ Material:
     - m_end_voronoiRandom: 0
     - m_lightingCategory: 1
     - m_lightingOptions: 1
-    - m_mainCategory: 0
+    - m_mainCategory: 1
     - m_mainOptions: 1
     - m_modifierCategory: 0
     - m_outlineOptions: 1
@@ -4052,7 +4053,7 @@ Material:
     - m_start_matcapHueShift: 0
     - m_start_mirrorOptions: 0
     - m_start_normalCorrect: 0
-    - m_start_outlineAdvanced: 0
+    - m_start_outlineAdvanced: 1
     - m_start_outlineBlending: 0
     - m_start_panosphereOptions: 0
     - m_start_parallax: 0
@@ -4371,7 +4372,7 @@ Material:
     - _LightingShadowMasksPan: {r: 0, g: 0, b: 0, a: 0}
     - _LightingShadowTexturePan: {r: 0, g: 0, b: 0, a: 0}
     - _LightngForcedDirection: {r: 0, g: 0, b: 0, a: 1}
-    - _LineColor: {r: 0.13207546, g: 0.13207546, b: 0.13207546, a: 1}
+    - _LineColor: {r: 0.13207549, g: 0.13207549, b: 0.13207549, a: 1}
     - _MainColorAdjustTexturePan: {r: 0, g: 0, b: 0, a: 0}
     - _MainDistanceFade: {r: 0, g: 0, b: 0, a: 0}
     - _MainFadeTexturePan: {r: 0, g: 0, b: 0, a: 0}
