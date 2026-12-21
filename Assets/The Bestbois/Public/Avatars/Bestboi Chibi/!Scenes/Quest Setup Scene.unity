@@ -191,6 +191,10 @@ PrefabInstance:
       propertyPath: m_BlendShapeWeights.Array.data[30]
       value: 100
       objectReference: {fileID: 0}
+    - target: {fileID: 1963255247101745753, guid: 623c895dcf342e345857c5b3aa9a2a5c, type: 3}
+      propertyPath: m_BlendShapeWeights.Array.data[55]
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -447,6 +451,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2314495310794623441, guid: 88151672747782243b42aadb2e95068d, type: 3}
+      propertyPath: m_BlendShapeWeights.Array.data[30]
+      value: 100
+      objectReference: {fileID: 0}
     - target: {fileID: 7281486238056246991, guid: 88151672747782243b42aadb2e95068d, type: 3}
       propertyPath: m_RootOrder
       value: 4

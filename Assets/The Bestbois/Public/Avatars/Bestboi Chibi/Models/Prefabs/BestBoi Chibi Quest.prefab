@@ -2939,7 +2939,6 @@ GameObject:
   - component: {fileID: 3741688591378625717}
   - component: {fileID: 7946277783742493811}
   - component: {fileID: 7946277783742493812}
-  - component: {fileID: 4453728030975520481}
   - component: {fileID: -3906771773890728361}
   - component: {fileID: -861977358078521201}
   - component: {fileID: 7547254231952222552}
@@ -4151,33 +4150,6 @@ MonoBehaviour:
   contentType: 0
   assetBundleUnityVersion: 
   fallbackStatus: 3
---- !u!114 &4453728030975520481
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7946277783742493813}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 3
-  unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1496.0
-  somethingIsBroken: 0
-  config:
-    features: []
-  content:
-    rid: 2853719267083026674
-  references:
-    version: 2
-    RefIds:
-    - rid: 2853719267083026674
-      type: {class: BoundingBoxFix2, ns: VF.Model.Feature, asm: VRCFury}
-      data:
-        version: 0
 --- !u!114 &-3906771773890728361
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4192,7 +4164,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1496.0
+  vrcfuryVersion: 1.1558.0
   somethingIsBroken: 0
   config:
     features: []
@@ -4219,7 +4191,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   version: 3
   unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1496.0
+  vrcfuryVersion: 1.1558.0
   somethingIsBroken: 0
   config:
     features: []
