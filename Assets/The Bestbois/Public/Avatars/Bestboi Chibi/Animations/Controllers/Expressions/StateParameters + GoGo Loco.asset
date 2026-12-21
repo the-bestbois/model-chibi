@@ -12,124 +12,221 @@ MonoBehaviour:
   m_Script: {fileID: -1506855854, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
   m_Name: StateParameters + GoGo Loco
   m_EditorClassIdentifier: 
+  isEmpty: 0
   parameters:
   - name: VRCEmote
     valueType: 0
     saved: 0
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Facial Gestures Disabled
     valueType: 2
     saved: 1
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Tongue Dynamics Disabled
     valueType: 2
     saved: 1
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Tail Sway Disabled
     valueType: 2
     saved: 1
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: TailX
     valueType: 1
     saved: 0
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: TailY
     valueType: 1
     saved: 0
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: EarsX
     valueType: 1
     saved: 0
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: EarsY
     valueType: 1
     saved: 0
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Eyes
     valueType: 2
     saved: 1
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Claws
     valueType: 1
     saved: 1
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: FaceH
     valueType: 1
     saved: 0
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: FaceV
     valueType: 1
     saved: 0
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/Float
     valueType: 1
     saved: 0
     defaultValue: 0
     networkSynced: 1
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/PoseRadial
     valueType: 1
     saved: 0
     defaultValue: 0
     networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/Stationary
     valueType: 2
     saved: 0
     defaultValue: 0
     networkSynced: 0
+    bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/Locomotion
     valueType: 2
     saved: 1
     defaultValue: 0
     networkSynced: 0
+    bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/Jump&Fall
     valueType: 2
     saved: 1
     defaultValue: 0
     networkSynced: 0
+    bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/StandIdle
     valueType: 0
     saved: 1
     defaultValue: 0
     networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/CrouchIdle
     valueType: 0
     saved: 1
     defaultValue: 0
     networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/ProneIdle
     valueType: 0
     saved: 1
     defaultValue: 0
     networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/Swimming
     valueType: 2
     saved: 0
     defaultValue: 0
     networkSynced: 0
+    bitWidth: 1
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/PuppetX
     valueType: 1
     saved: 0
     defaultValue: 0
     networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/PuppetY
     valueType: 1
     saved: 0
     defaultValue: 0
     networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
   - name: Go/Height
     valueType: 1
     saved: 0
     defaultValue: 0
     networkSynced: 0
+    bitWidth: 8
+    useCustomLerpDuration: 0
+    customLerpDuration: 0
+    flippedRepresentation: 0
