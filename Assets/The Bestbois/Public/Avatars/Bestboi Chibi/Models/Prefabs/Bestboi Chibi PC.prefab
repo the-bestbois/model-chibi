@@ -1603,7 +1603,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3f8189cc774062241bb20a1fc09d57e2, type: 3}
       propertyPath: m_Name
-      value: BestBoi Chibi PC
+      value: Bestboi Chibi PC
       objectReference: {fileID: 0}
     - target: {fileID: 1630794972795428178, guid: 3f8189cc774062241bb20a1fc09d57e2, type: 3}
       propertyPath: m_Materials.Array.data[0]
@@ -1679,6 +1679,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3f8189cc774062241bb20a1fc09d57e2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8899501900631955930}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3f8189cc774062241bb20a1fc09d57e2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6806362861171311037}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3f8189cc774062241bb20a1fc09d57e2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6030161835505117036}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3f8189cc774062241bb20a1fc09d57e2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4596657960010998860}
@@ -2265,6 +2271,70 @@ MonoBehaviour:
         version: 0
         disableLayers: []
         globalParam: 
+--- !u!114 &6806362861171311037
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7690833097614523119}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1558.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 3809657666396487817
+  references:
+    version: 2
+    RefIds:
+    - rid: 3809657666396487817
+      type: {class: SetIcon, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 1
+        path: Accessories
+        icon:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 0ff9333af28b8224893850e22c95e496|Packages/com.vrchat.avatars/Samples/AV3
+            Demo Assets/Expressions Menu/Icons/item_wand.png
+          objRef: {fileID: 2800000, guid: 0ff9333af28b8224893850e22c95e496, type: 3}
+--- !u!114 &6030161835505117036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7690833097614523119}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1558.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 3809657666396487818
+  references:
+    version: 2
+    RefIds:
+    - rid: 3809657666396487818
+      type: {class: ReorderMenuItem, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 0
+        path: Toggles
+        position: 999
 --- !u!114 &4596657960010998860
 MonoBehaviour:
   m_ObjectHideFlags: 0
