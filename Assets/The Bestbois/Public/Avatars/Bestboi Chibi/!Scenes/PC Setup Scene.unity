@@ -123,1523 +123,16 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1001 &297970071
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1566173172}
-    m_Modifications:
-    - target: {fileID: 100000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_Name
-      value: longer hair
-      objectReference: {fileID: 0}
-    - target: {fileID: 100000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.041
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071067
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_DirtyAABB
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Center.x
-      value: 0.00029720453
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Center.y
-      value: 0.00043542671
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Center.z
-      value: 0.013394859
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Extent.x
-      value: 0.0020879407
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Extent.y
-      value: 0.0038715163
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Extent.z
-      value: 0.0030116388
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[0]
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 100000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 297970074}
-  m_SourcePrefab: {fileID: 100100000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
---- !u!4 &297970072 stripped
+--- !u!4 &848489262 stripped
 Transform:
-  m_CorrespondingSourceObject: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-  m_PrefabInstance: {fileID: 297970071}
+  m_CorrespondingSourceObject: {fileID: 6151160046836834154, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+  m_PrefabInstance: {fileID: 283011069546876559}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &297970073 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 100000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-  m_PrefabInstance: {fileID: 297970071}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &297970074
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 297970073}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 3
-  unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1558.0
-  somethingIsBroken: 0
-  config:
-    features: []
-  content:
-    rid: 4480189319256735842
-  references:
-    version: 2
-    RefIds:
-    - rid: 4480189319256735842
-      type: {class: ArmatureLink, ns: VF.Model.Feature, asm: VRCFury}
-      data:
-        version: 7
-        propBone: {fileID: 297970073}
-        linkTo:
-        - useBone: 1
-          bone: 10
-          useObj: 0
-          obj: {fileID: 0}
-          offset: 
-        removeBoneSuffix: 
-        removeParentConstraints: 1
-        forceMergedName: 
-        forceOneWorldScale: 0
-        recursive: 0
-        alignPosition: 0
-        alignRotation: 0
-        alignScale: 0
-        autoScaleFactor: 1
-        scalingFactorPowersOf10Only: 1
-        skinRewriteScalingFactor: 1
-        useOptimizedUpload: 0
-        useBoneMerging: 0
-        keepBoneOffsets: 0
-        physbonesOnAvatarBones: 0
-        boneOnAvatar: 0
-        bonePathOnAvatar: 
-        fallbackBones: 
-        keepBoneOffsets2: 0
-        linkMode: 4
---- !u!1001 &389331475
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 107120397287330316, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: blueprintId
-      value: avtr_1a9fb777-1dd5-4f59-b2e2-7d93cb64314c
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: unityVersion
-      value: 2022.3.22f1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.size
-      value: 75
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[0].hash
-      value: -1193106470
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[0].name
-      value: Left Finger.Fist
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[1].hash
-      value: -2004655550
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[1].name
-      value: Left Finger.Point
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[2].hash
-      value: 937900034
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[2].name
-      value: Left Finger.Open
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[3].hash
-      value: 909348129
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[3].name
-      value: Left Finger.Peace
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[4].hash
-      value: 920556750
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[4].name
-      value: Left Finger.RockNRoll
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[5].hash
-      value: -723517738
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[5].name
-      value: Left Finger.Gun
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[6].hash
-      value: 1965988672
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[6].name
-      value: Left Finger.Thumbs up
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[7].hash
-      value: 1337134771
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[7].name
-      value: Left Finger.Idle
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[8].hash
-      value: 678723683
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[8].name
-      value: Right Finger.Fist
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[9].hash
-      value: 984547145
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[9].name
-      value: Right Finger.Point
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[10].hash
-      value: -1485759557
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[10].name
-      value: Right Finger.Open
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[11].hash
-      value: -2078404566
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[11].name
-      value: Right Finger.Peace
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[12].hash
-      value: 290566179
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[12].name
-      value: Right Finger.RockNRoll
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[13].hash
-      value: -35531047
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[13].name
-      value: Right Finger.Gun
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[14].hash
-      value: 1386332077
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[14].name
-      value: Right Finger.Thumbs up
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[15].hash
-      value: -551211766
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[15].name
-      value: Right Finger.Idle
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[16].hash
-      value: 1962674874
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[16].name
-      value: EARS Blend Tree
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[17].hash
-      value: -644044165
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[17].name
-      value: TAIL Blend Tree
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[18].hash
-      value: -642023093
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[18].name
-      value: Ears Idle
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[19].hash
-      value: -131261385
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[19].name
-      value: EARS Angry
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[20].hash
-      value: -2046707353
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[20].name
-      value: EARS Happy
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[21].hash
-      value: -1381524489
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[21].name
-      value: EARS Smug
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[22].hash
-      value: 1787131576
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[22].name
-      value: EARS Happy 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[23].hash
-      value: 1988231847
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[23].name
-      value: EARS Angry 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[24].hash
-      value: -828074272
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[24].name
-      value: EARS Smug 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[25].hash
-      value: -126810084
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[25].name
-      value: Tail Idlesway
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[26].hash
-      value: 1029281620
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[26].name
-      value: Tail Waggy
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[27].hash
-      value: 419902218
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[27].name
-      value: Death
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[28].hash
-      value: 1103928172
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[28].name
-      value: Ear scratch
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[29].hash
-      value: -1582540815
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[29].name
-      value: Happy hops
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[30].hash
-      value: -1931742824
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[30].name
-      value: Nod
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[31].hash
-      value: -779488169
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[31].name
-      value: Float and splat
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[32].hash
-      value: 962413785
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[32].name
-      value: seated_raise_hand-hold
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[33].hash
-      value: -710796399
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[33].name
-      value: vrc2_seated_point
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[34].hash
-      value: 1083353907
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[34].name
-      value: vrc2_seated_laugh
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[35].hash
-      value: -618450521
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[35].name
-      value: vrc2_seated_drum-loop
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[36].hash
-      value: 172075476
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[36].name
-      value: vrc2_seated_disbelief
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[37].hash
-      value: 1774229777
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[37].name
-      value: vrc2_seated_disapprove
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[38].hash
-      value: 1244035295
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[38].name
-      value: seated_clap-loop
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[39].hash
-      value: -604667415
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[39].name
-      value: seated_shake_fist
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[40].hash
-      value: 711312144
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[40].name
-      value: BlendOut Stand
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[41].hash
-      value: 1242512264
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[41].name
-      value: Prepare Standing
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[42].hash
-      value: -1439543933
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[42].name
-      value: WaitForActionOrAFK
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[43].hash
-      value: 1745884183
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[43].name
-      value: AFK
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[44].hash
-      value: 1323262204
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[44].name
-      value: BlendOut
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[45].hash
-      value: 877246816
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[45].name
-      value: Afk Init
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[46].hash
-      value: 1056010405
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[46].name
-      value: Restore Tracking (stand)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[47].hash
-      value: -916604327
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[47].name
-      value: Prepare Sitting
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[48].hash
-      value: 527979128
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[48].name
-      value: BlendOut Sit
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[49].hash
-      value: 378145609
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[49].name
-      value: Restore Tracking (sit)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[50].hash
-      value: -741837223
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[50].name
-      value: Sit
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[51].hash
-      value: -736909534
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[51].name
-      value: Emote 7
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[52].hash
-      value: 1152170675
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[52].name
-      value: Emote 8
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[53].hash
-      value: -1803457990
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[53].name
-      value: Splat (auto)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[54].hash
-      value: 158133491
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[54].name
-      value: Land (forced)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[55].hash
-      value: 390156271
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[55].name
-      value: Get up
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[56].hash
-      value: 1782304373
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[56].name
-      value: Float and land
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[57].hash
-      value: -11156850
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[57].name
-      value: Land (auto)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[58].hash
-      value: 316221916
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[58].name
-      value: getup_from_back
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[59].hash
-      value: -898578716
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[59].name
-      value: Face Blend Tree
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[60].hash
-      value: 513795508
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[60].name
-      value: ClawTree
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[61].hash
-      value: -186876252
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[61].name
-      value: EM Squint
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[62].hash
-      value: -40971731
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[62].name
-      value: no overrides
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[63].hash
-      value: 1934486815
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[63].name
-      value: New StateMachine.facial idle
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[64].hash
-      value: 904638169
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[64].name
-      value: New StateMachine.EM BigBlep
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[65].hash
-      value: -152927426
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[65].name
-      value: New StateMachine.EM Smiling
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[66].hash
-      value: -707419133
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[66].name
-      value: New StateMachine.EM Angry
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[67].hash
-      value: 1475355144
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[67].name
-      value: New StateMachine.EM Smug
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[68].hash
-      value: 1967542212
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[68].name
-      value: New StateMachine.EM SmBlep
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[69].hash
-      value: -1074347788
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[69].name
-      value: New StateMachine.facial idle
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[70].hash
-      value: -2102275987
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[70].name
-      value: New StateMachine.EM BigBlep
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[71].hash
-      value: -1838890822
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[71].name
-      value: New StateMachine.EM SmBlep
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[72].hash
-      value: 1333255437
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[72].name
-      value: New StateMachine.EM Angry
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[73].hash
-      value: 1245354633
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[73].name
-      value: New StateMachine.EM Smug
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[74].hash
-      value: 1102642570
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[74].name
-      value: New StateMachine.EM Smiling
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: baseAnimationLayers.Array.data[0].isDefault
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: customEyeLookSettings.eyesLookingRight.right.y
-      value: 0.1736483
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: specialAnimationLayers.Array.data[0].isDefault
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: specialAnimationLayers.Array.data[1].isDefault
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: baseAnimationLayers.Array.data[0].animatorController
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: specialAnimationLayers.Array.data[0].animatorController
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: specialAnimationLayers.Array.data[1].animatorController
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 2713734238711892892, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Name
-      value: TailBags (broken as fuck)
-      objectReference: {fileID: 0}
-    - target: {fileID: 3226863016676243243, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: ShowMeshAndMaterialMergePreview
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3226863016676243243, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: settings.UseRingFingerAsFootCollider
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3975372064502046429, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Controller
-      value: 
-      objectReference: {fileID: 9100000, guid: 80e8895bb642e682ba030c76c9dc4d04, type: 2}
-    - target: {fileID: 4245633855127577663, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Bones.Array.data[3]
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 4820413300470726957, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Name
-      value: Tail root
-      objectReference: {fileID: 0}
-    - target: {fileID: 6880058962460690729, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7007625137045121302, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Name
-      value: Tail
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7428701649581602076, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7674318124722314781, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Name
-      value: Bestboi Chibi Base
-      objectReference: {fileID: 0}
-    - target: {fileID: 7674318124722314781, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7686710209552953689, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[0]
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7686710209552953689, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[1]
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8133625302297460254, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Materials.Array.data[0]
-      value: 
-      objectReference: {fileID: 2100000, guid: 18592d71fd3497947b384cfa18800898, type: 2}
-    - target: {fileID: 8133625302297460254, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[23]
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8133625302297460254, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[24]
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8133625302297460254, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[28]
-      value: 100
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects:
-    - {fileID: 7707551292380754793, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-    - {fileID: 7645865886665269017, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-    - {fileID: 2713734238711892892, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      insertIndex: 3
-      addedObject: {fileID: 1566173172}
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
---- !u!4 &389331476 stripped
+--- !u!4 &1118354448 stripped
 Transform:
-  m_CorrespondingSourceObject: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-  m_PrefabInstance: {fileID: 389331475}
+  m_CorrespondingSourceObject: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+  m_PrefabInstance: {fileID: 2182051204860002426}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &888401961
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 888401962}
-  - component: {fileID: 888401963}
-  m_Layer: 0
-  m_Name: Hair
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &888401962
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 888401961}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1800845248}
-  - {fileID: 1056468056}
-  m_Father: {fileID: 929957857}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &888401963
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 888401961}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 3
-  unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1558.0
-  somethingIsBroken: 0
-  config:
-    features: []
-  content:
-    rid: 3809657640750678065
-  references:
-    version: 2
-    RefIds:
-    - rid: 3809657640750678065
-      type: {class: FullController, ns: VF.Model.Feature, asm: VRCFury}
-      data:
-        version: 4
-        controllers:
-        - controller:
-            version: 1
-            fileID: 0
-            guid: 
-            id: 80e8895bb642e682ba030c76c9dc4d04|Assets/The Bestbois/Public/Avatars/Bestboi
-              Chibi/Animations/Controllers/AnimControls/FX_Hair.controller
-            objRef: {fileID: 9100000, guid: 80e8895bb642e682ba030c76c9dc4d04, type: 2}
-          type: 5
-        menus:
-        - menu:
-            version: 1
-            fileID: 0
-            guid: 
-            id: 6f10713a9f73090598510a9d23c31314|Assets/The Bestbois/Public/Avatars/Bestboi
-              Chibi/Animations/Controllers/Expressions/ExpressionMenu (hair).asset
-            objRef: {fileID: 11400000, guid: 6f10713a9f73090598510a9d23c31314, type: 2}
-          prefix: 
-        prms:
-        - parameters:
-            version: 1
-            fileID: 0
-            guid: 
-            id: 35b8bbea67a8f218d9d6c171796d582f|Assets/The Bestbois/Public/Avatars/Bestboi
-              Chibi/Animations/Controllers/Expressions/StateParameters (hair).asset
-            objRef: {fileID: 11400000, guid: 35b8bbea67a8f218d9d6c171796d582f, type: 2}
-        smoothedPrms: []
-        globalParams:
-        - Hair
-        ignoreSaved: 0
-        toggleParam: 
-        rootObjOverride: {fileID: 0}
-        rootBindingsApplyToAvatar: 0
-        overwriteLocomotion: 1
-        rewriteBindings:
-        - from: Hair
-          to: 
-          delete: 0
-        allowMissingAssets: 0
-        injectParams: []
-        faceTrackingMeshes: []
-        faceTrackingBlendshapeSets: []
-        faceTrackingParameterBehaviors: []
-        visemeDampenMode: 0
-        visemeDampenAmount: 1
-        disableAvatarDescriptorEyeBoneRotation: 0
-        injectSpsDepthParam: 
-        injectSpsVelocityParam: 
-        allNonsyncedAreGlobal: 0
-        controller:
-          version: 1
-          fileID: 0
-          guid: 
-          id: 
-          objRef: {fileID: 0}
-        menu:
-          version: 1
-          fileID: 0
-          guid: 
-          id: 
-          objRef: {fileID: 0}
-        parameters:
-          version: 1
-          fileID: 0
-          guid: 
-          id: 
-          objRef: {fileID: 0}
-        submenu: 
-        removePrefixes: []
-        addPrefix: 
-        useSecurityForToggle: 0
---- !u!4 &929957857 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-  m_PrefabInstance: {fileID: 1480106605}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1056468055 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 100000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-  m_PrefabInstance: {fileID: 1119241881}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &1056468056 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-  m_PrefabInstance: {fileID: 1119241881}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1056468057
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1056468055}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 3
-  unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1558.0
-  somethingIsBroken: 0
-  config:
-    features: []
-  content:
-    rid: 4480189319256735843
-  references:
-    version: 2
-    RefIds:
-    - rid: 4480189319256735843
-      type: {class: ArmatureLink, ns: VF.Model.Feature, asm: VRCFury}
-      data:
-        version: 7
-        propBone: {fileID: 1056468055}
-        linkTo:
-        - useBone: 1
-          bone: 10
-          useObj: 0
-          obj: {fileID: 0}
-          offset: 
-        removeBoneSuffix: 
-        removeParentConstraints: 1
-        forceMergedName: 
-        forceOneWorldScale: 0
-        recursive: 0
-        alignPosition: 0
-        alignRotation: 0
-        alignScale: 0
-        autoScaleFactor: 1
-        scalingFactorPowersOf10Only: 1
-        skinRewriteScalingFactor: 1
-        useOptimizedUpload: 0
-        useBoneMerging: 0
-        keepBoneOffsets: 0
-        physbonesOnAvatarBones: 0
-        boneOnAvatar: 0
-        bonePathOnAvatar: 
-        fallbackBones: 
-        keepBoneOffsets2: 0
-        linkMode: 4
---- !u!1001 &1108596582
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1566173172}
-    m_Modifications:
-    - target: {fileID: 100000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_Name
-      value: mohawk
-      objectReference: {fileID: 0}
-    - target: {fileID: 100000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 107.67305
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.025
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0.001
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071067
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_DirtyAABB
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Center.x
-      value: 0.00006558251
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Center.y
-      value: -0.0005932647
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Center.z
-      value: 0.013599741
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Extent.x
-      value: 0.0017453802
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Extent.y
-      value: 0.003541531
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Extent.z
-      value: 0.0025613857
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[0]
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[1]
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 100000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1108596585}
-  m_SourcePrefab: {fileID: 100100000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
---- !u!4 &1108596583 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-  m_PrefabInstance: {fileID: 1108596582}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1108596584 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 100000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-  m_PrefabInstance: {fileID: 1108596582}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1108596585
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1108596584}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 3
-  unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1558.0
-  somethingIsBroken: 0
-  config:
-    features: []
-  content:
-    rid: 4480189319256735843
-  references:
-    version: 2
-    RefIds:
-    - rid: 4480189319256735843
-      type: {class: ArmatureLink, ns: VF.Model.Feature, asm: VRCFury}
-      data:
-        version: 7
-        propBone: {fileID: 1108596584}
-        linkTo:
-        - useBone: 1
-          bone: 10
-          useObj: 0
-          obj: {fileID: 0}
-          offset: 
-        removeBoneSuffix: 
-        removeParentConstraints: 1
-        forceMergedName: 
-        forceOneWorldScale: 0
-        recursive: 0
-        alignPosition: 0
-        alignRotation: 0
-        alignScale: 0
-        autoScaleFactor: 1
-        scalingFactorPowersOf10Only: 1
-        skinRewriteScalingFactor: 1
-        useOptimizedUpload: 0
-        useBoneMerging: 0
-        keepBoneOffsets: 0
-        physbonesOnAvatarBones: 0
-        boneOnAvatar: 0
-        bonePathOnAvatar: 
-        fallbackBones: 
-        keepBoneOffsets2: 0
-        linkMode: 4
---- !u!1001 &1119241881
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 888401962}
-    m_Modifications:
-    - target: {fileID: 100000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_Name
-      value: mohawk
-      objectReference: {fileID: 0}
-    - target: {fileID: 100000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 107.67305
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.025
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0.001
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071067
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_DirtyAABB
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Center.x
-      value: 0.00006558251
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Center.y
-      value: -0.0005932647
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Center.z
-      value: 0.013599741
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Extent.x
-      value: 0.0017453802
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Extent.y
-      value: 0.003541531
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_AABB.m_Extent.z
-      value: 0.0025613857
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[0]
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[1]
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 100000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1056468057}
-  m_SourcePrefab: {fileID: 100100000, guid: 542bc3f743703f34da4fa69b4e097758, type: 3}
---- !u!1001 &1218623646
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 888401962}
-    m_Modifications:
-    - target: {fileID: 100000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_Name
-      value: longer hair
-      objectReference: {fileID: 0}
-    - target: {fileID: 100000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.041
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.7071067
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0.7071068
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_DirtyAABB
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Center.x
-      value: 0.00029720453
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Center.y
-      value: 0.00043542671
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Center.z
-      value: 0.013394859
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Extent.x
-      value: 0.0020879407
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Extent.y
-      value: 0.0038715163
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_AABB.m_Extent.z
-      value: 0.0030116388
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 13700000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[0]
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 100000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1800845249}
-  m_SourcePrefab: {fileID: 100100000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
 --- !u!1 &1223657320
 GameObject:
   m_ObjectHideFlags: 0
@@ -1734,962 +227,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 50.000004, y: -200.44199, z: 0}
---- !u!1001 &1480106605
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 107120397287330316, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: blueprintId
-      value: avtr_1a9fb777-1dd5-4f59-b2e2-7d93cb64314c
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: unityVersion
-      value: 2022.3.22f1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.size
-      value: 75
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[0].hash
-      value: -1193106470
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[0].name
-      value: Left Finger.Fist
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[1].hash
-      value: -2004655550
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[1].name
-      value: Left Finger.Point
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[2].hash
-      value: 937900034
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[2].name
-      value: Left Finger.Open
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[3].hash
-      value: 909348129
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[3].name
-      value: Left Finger.Peace
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[4].hash
-      value: 920556750
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[4].name
-      value: Left Finger.RockNRoll
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[5].hash
-      value: -723517738
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[5].name
-      value: Left Finger.Gun
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[6].hash
-      value: 1965988672
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[6].name
-      value: Left Finger.Thumbs up
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[7].hash
-      value: 1337134771
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[7].name
-      value: Left Finger.Idle
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[8].hash
-      value: 678723683
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[8].name
-      value: Right Finger.Fist
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[9].hash
-      value: 984547145
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[9].name
-      value: Right Finger.Point
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[10].hash
-      value: -1485759557
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[10].name
-      value: Right Finger.Open
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[11].hash
-      value: -2078404566
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[11].name
-      value: Right Finger.Peace
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[12].hash
-      value: 290566179
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[12].name
-      value: Right Finger.RockNRoll
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[13].hash
-      value: -35531047
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[13].name
-      value: Right Finger.Gun
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[14].hash
-      value: 1386332077
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[14].name
-      value: Right Finger.Thumbs up
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[15].hash
-      value: -551211766
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[15].name
-      value: Right Finger.Idle
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[16].hash
-      value: 1962674874
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[16].name
-      value: EARS Blend Tree
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[17].hash
-      value: -644044165
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[17].name
-      value: TAIL Blend Tree
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[18].hash
-      value: -642023093
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[18].name
-      value: Ears Idle
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[19].hash
-      value: -131261385
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[19].name
-      value: EARS Angry
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[20].hash
-      value: -2046707353
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[20].name
-      value: EARS Happy
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[21].hash
-      value: -1381524489
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[21].name
-      value: EARS Smug
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[22].hash
-      value: 1787131576
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[22].name
-      value: EARS Happy 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[23].hash
-      value: 1988231847
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[23].name
-      value: EARS Angry 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[24].hash
-      value: -828074272
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[24].name
-      value: EARS Smug 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[25].hash
-      value: -126810084
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[25].name
-      value: Tail Idlesway
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[26].hash
-      value: 1029281620
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[26].name
-      value: Tail Waggy
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[27].hash
-      value: 419902218
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[27].name
-      value: Death
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[28].hash
-      value: 1103928172
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[28].name
-      value: Ear scratch
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[29].hash
-      value: -1582540815
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[29].name
-      value: Happy hops
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[30].hash
-      value: -1931742824
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[30].name
-      value: Nod
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[31].hash
-      value: -779488169
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[31].name
-      value: Float and splat
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[32].hash
-      value: 962413785
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[32].name
-      value: seated_raise_hand-hold
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[33].hash
-      value: -710796399
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[33].name
-      value: vrc2_seated_point
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[34].hash
-      value: 1083353907
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[34].name
-      value: vrc2_seated_laugh
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[35].hash
-      value: -618450521
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[35].name
-      value: vrc2_seated_drum-loop
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[36].hash
-      value: 172075476
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[36].name
-      value: vrc2_seated_disbelief
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[37].hash
-      value: 1774229777
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[37].name
-      value: vrc2_seated_disapprove
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[38].hash
-      value: 1244035295
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[38].name
-      value: seated_clap-loop
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[39].hash
-      value: -604667415
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[39].name
-      value: seated_shake_fist
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[40].hash
-      value: 711312144
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[40].name
-      value: BlendOut Stand
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[41].hash
-      value: 1242512264
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[41].name
-      value: Prepare Standing
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[42].hash
-      value: -1439543933
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[42].name
-      value: WaitForActionOrAFK
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[43].hash
-      value: 1745884183
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[43].name
-      value: AFK
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[44].hash
-      value: 1323262204
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[44].name
-      value: BlendOut
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[45].hash
-      value: 877246816
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[45].name
-      value: Afk Init
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[46].hash
-      value: 1056010405
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[46].name
-      value: Restore Tracking (stand)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[47].hash
-      value: -916604327
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[47].name
-      value: Prepare Sitting
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[48].hash
-      value: 527979128
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[48].name
-      value: BlendOut Sit
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[49].hash
-      value: 378145609
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[49].name
-      value: Restore Tracking (sit)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[50].hash
-      value: -741837223
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[50].name
-      value: Sit
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[51].hash
-      value: -736909534
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[51].name
-      value: Emote 7
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[52].hash
-      value: 1152170675
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[52].name
-      value: Emote 8
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[53].hash
-      value: -1803457990
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[53].name
-      value: Splat (auto)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[54].hash
-      value: 158133491
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[54].name
-      value: Land (forced)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[55].hash
-      value: 390156271
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[55].name
-      value: Get up
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[56].hash
-      value: 1782304373
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[56].name
-      value: Float and land
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[57].hash
-      value: -11156850
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[57].name
-      value: Land (auto)
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[58].hash
-      value: 316221916
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[58].name
-      value: getup_from_back
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[59].hash
-      value: -898578716
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[59].name
-      value: Face Blend Tree
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[60].hash
-      value: 513795508
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[60].name
-      value: ClawTree
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[61].hash
-      value: -186876252
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[61].name
-      value: EM Squint
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[62].hash
-      value: -40971731
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[62].name
-      value: no overrides
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[63].hash
-      value: 1934486815
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[63].name
-      value: New StateMachine.facial idle
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[64].hash
-      value: 904638169
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[64].name
-      value: New StateMachine.EM BigBlep
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[65].hash
-      value: -152927426
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[65].name
-      value: New StateMachine.EM Smiling
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[66].hash
-      value: -707419133
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[66].name
-      value: New StateMachine.EM Angry
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[67].hash
-      value: 1475355144
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[67].name
-      value: New StateMachine.EM Smug
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[68].hash
-      value: 1967542212
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[68].name
-      value: New StateMachine.EM SmBlep
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[69].hash
-      value: -1074347788
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[69].name
-      value: New StateMachine.facial idle
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[70].hash
-      value: -2102275987
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[70].name
-      value: New StateMachine.EM BigBlep
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[71].hash
-      value: -1838890822
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[71].name
-      value: New StateMachine.EM SmBlep
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[72].hash
-      value: 1333255437
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[72].name
-      value: New StateMachine.EM Angry
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[73].hash
-      value: 1245354633
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[73].name
-      value: New StateMachine.EM Smug
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[74].hash
-      value: 1102642570
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: animationHashSet.Array.data[74].name
-      value: New StateMachine.EM Smiling
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: baseAnimationLayers.Array.data[0].isDefault
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: customEyeLookSettings.eyesLookingRight.right.y
-      value: 0.1736483
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: specialAnimationLayers.Array.data[0].isDefault
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: specialAnimationLayers.Array.data[1].isDefault
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: baseAnimationLayers.Array.data[0].animatorController
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: specialAnimationLayers.Array.data[0].animatorController
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 1790497642091962824, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: specialAnimationLayers.Array.data[1].animatorController
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 2713734238711892892, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Name
-      value: TailBags (broken as fuck)
-      objectReference: {fileID: 0}
-    - target: {fileID: 3226863016676243243, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: ShowMeshAndMaterialMergePreview
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3226863016676243243, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: settings.UseRingFingerAsFootCollider
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3975372064502046429, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Controller
-      value: 
-      objectReference: {fileID: 9100000, guid: 80e8895bb642e682ba030c76c9dc4d04, type: 2}
-    - target: {fileID: 4245633855127577663, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Bones.Array.data[3]
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 4820413300470726957, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Name
-      value: Tail root
-      objectReference: {fileID: 0}
-    - target: {fileID: 6880058962460690729, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7007625137045121302, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Name
-      value: Tail
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7428701649581602076, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7674318124722314781, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_Name
-      value: Bestboi Chibi Base (1)
-      objectReference: {fileID: 0}
-    - target: {fileID: 7674318124722314781, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7686710209552953689, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[0]
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7686710209552953689, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[1]
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8133625302297460254, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[23]
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8133625302297460254, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[24]
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8133625302297460254, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      propertyPath: m_BlendShapeWeights.Array.data[28]
-      value: 100
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects:
-    - {fileID: 7707551292380754793, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-    - {fileID: 7645865886665269017, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-    - {fileID: 2713734238711892892, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 7046856884100924583, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
-      insertIndex: 3
-      addedObject: {fileID: 888401962}
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 43a1d507a8a88454ead345a47a7cbb3b, type: 3}
---- !u!1 &1566173171
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1566173172}
-  - component: {fileID: 1566173173}
-  - component: {fileID: 1566173174}
-  m_Layer: 0
-  m_Name: Hair
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1566173172
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1566173171}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 297970072}
-  - {fileID: 1108596583}
-  m_Father: {fileID: 389331476}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1566173173
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1566173171}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 3
-  unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1558.0
-  somethingIsBroken: 0
-  config:
-    features: []
-  content:
-    rid: 3809657640750678065
-  references:
-    version: 2
-    RefIds:
-    - rid: 3809657640750678065
-      type: {class: FullController, ns: VF.Model.Feature, asm: VRCFury}
-      data:
-        version: 4
-        controllers:
-        - controller:
-            version: 1
-            fileID: 0
-            guid: 
-            id: 80e8895bb642e682ba030c76c9dc4d04|Assets/The Bestbois/Public/Avatars/Bestboi
-              Chibi/Animations/Controllers/AnimControls/FX_Hair.controller
-            objRef: {fileID: 9100000, guid: 80e8895bb642e682ba030c76c9dc4d04, type: 2}
-          type: 5
-        menus: []
-        prms: []
-        smoothedPrms: []
-        globalParams:
-        - Hair
-        ignoreSaved: 0
-        toggleParam: 
-        rootObjOverride: {fileID: 0}
-        rootBindingsApplyToAvatar: 0
-        overwriteLocomotion: 1
-        rewriteBindings:
-        - from: Hair
-          to: 
-          delete: 0
-        allowMissingAssets: 0
-        injectParams: []
-        faceTrackingMeshes: []
-        faceTrackingBlendshapeSets: []
-        faceTrackingParameterBehaviors: []
-        visemeDampenMode: 0
-        visemeDampenAmount: 1
-        disableAvatarDescriptorEyeBoneRotation: 0
-        injectSpsDepthParam: 
-        injectSpsVelocityParam: 
-        allNonsyncedAreGlobal: 0
-        controller:
-          version: 1
-          fileID: 0
-          guid: 
-          id: 
-          objRef: {fileID: 0}
-        menu:
-          version: 1
-          fileID: 0
-          guid: 
-          id: 
-          objRef: {fileID: 0}
-        parameters:
-          version: 1
-          fileID: 0
-          guid: 
-          id: 
-          objRef: {fileID: 0}
-        submenu: 
-        removePrefixes: []
-        addPrefix: 
-        useSecurityForToggle: 0
---- !u!114 &1566173174
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1566173171}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 3
-  unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1558.0
-  somethingIsBroken: 0
-  config:
-    features: []
-  content:
-    rid: 3809657640750678095
-  references:
-    version: 2
-    RefIds:
-    - rid: 3809657640750678095
-      type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
-      data:
-        version: 3
-        name: BodyCtrls/Hair
-        state:
-          actions: []
-        saved: 0
-        slider: 1
-        sliderBitWidthOverride: 0
-        sliderInactiveAtZero: 0
-        securityEnabled: 0
-        defaultOn: 0
-        includeInRest: 0
-        exclusiveOffState: 0
-        enableExclusiveTag: 0
-        exclusiveTag: 
-        resetPhysbones: []
-        hasExitTime: 0
-        enableIcon: 1
-        icon:
-          version: 1
-          fileID: 0
-          guid: 
-          id: eeb6f3e482046c5d3ba0b805f012a2c5|Assets/The Bestbois/Public/Avatars/Bestboi
-            Chibi/Animations/Icons/bestboi_hd_hair.png
-          objRef: {fileID: 2800000, guid: eeb6f3e482046c5d3ba0b805f012a2c5, type: 3}
-        enableDriveGlobalParam: 0
-        driveGlobalParam: 
-        separateLocal: 0
-        localState:
-          actions: []
-        hasTransition: 0
-        transitionStateIn:
-          actions: []
-        transitionStateOut:
-          actions: []
-        transitionTimeIn: 0
-        transitionTimeOut: 0
-        localTransitionStateIn:
-          actions: []
-        localTransitionStateOut:
-          actions: []
-        localTransitionTimeIn: 0
-        localTransitionTimeOut: 0
-        simpleOutTransition: 1
-        defaultSliderValue: 0
-        useGlobalParam: 1
-        globalParam: Hair
-        holdButton: 0
-        invertRestLogic: 0
-        expandIntoTransition: 1
 --- !u!1001 &1650393200
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2747,23 +284,18 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2cd7c2d73a12a214b930125a1ca4ed33, type: 3}
---- !u!1 &1800845247 stripped
+--- !u!1 &1970355353 stripped
 GameObject:
-  m_CorrespondingSourceObject: {fileID: 100000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-  m_PrefabInstance: {fileID: 1218623646}
+  m_CorrespondingSourceObject: {fileID: 7690833097614523119, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+  m_PrefabInstance: {fileID: 2182051204860002426}
   m_PrefabAsset: {fileID: 0}
---- !u!4 &1800845248 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 400000, guid: b943a2e137c4576489f266b2d5986750, type: 3}
-  m_PrefabInstance: {fileID: 1218623646}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1800845249
+--- !u!114 &1970355361
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1800845247}
+  m_GameObject: {fileID: 1970355353}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
@@ -2776,41 +308,255 @@ MonoBehaviour:
   config:
     features: []
   content:
-    rid: 4480189319256735842
+    rid: 3809657646237351940
   references:
     version: 2
     RefIds:
-    - rid: 4480189319256735842
-      type: {class: ArmatureLink, ns: VF.Model.Feature, asm: VRCFury}
+    - rid: 3809657646237351940
+      type: {class: GestureDriver, ns: VF.Model.Feature, asm: VRCFury}
       data:
-        version: 7
-        propBone: {fileID: 1800845247}
-        linkTo:
-        - useBone: 1
-          bone: 10
-          useObj: 0
-          obj: {fileID: 0}
-          offset: 
-        removeBoneSuffix: 
-        removeParentConstraints: 1
-        forceMergedName: 
-        forceOneWorldScale: 0
-        recursive: 0
-        alignPosition: 0
-        alignRotation: 0
-        alignScale: 0
-        autoScaleFactor: 1
-        scalingFactorPowersOf10Only: 1
-        skinRewriteScalingFactor: 1
-        useOptimizedUpload: 0
-        useBoneMerging: 0
-        keepBoneOffsets: 0
-        physbonesOnAvatarBones: 0
-        boneOnAvatar: 0
-        bonePathOnAvatar: 
-        fallbackBones: 
-        keepBoneOffsets2: 0
-        linkMode: 4
+        version: 0
+        gestures:
+        - version: 1
+          hand: 1
+          sign: 1
+          comboSign: 0
+          state:
+            actions:
+            - rid: 3809657646237351947
+          disableBlinking: 0
+          customTransitionTime: 0
+          transitionTime: 0
+          enableLockMenuItem: 0
+          lockMenuItem: 
+          enableExclusiveTag: 0
+          exclusiveTag: 
+          enableWeight: 0
+        - version: 1
+          hand: 2
+          sign: 1
+          comboSign: 0
+          state:
+            actions:
+            - rid: 3809657646237351948
+          disableBlinking: 0
+          customTransitionTime: 0
+          transitionTime: 0
+          enableLockMenuItem: 0
+          lockMenuItem: 
+          enableExclusiveTag: 0
+          exclusiveTag: 
+          enableWeight: 1
+        - version: 1
+          hand: 0
+          sign: 2
+          comboSign: 0
+          state:
+            actions:
+            - rid: 3809657646237351949
+          disableBlinking: 0
+          customTransitionTime: 0
+          transitionTime: 0
+          enableLockMenuItem: 0
+          lockMenuItem: 
+          enableExclusiveTag: 0
+          exclusiveTag: 
+          enableWeight: 0
+        - version: 1
+          hand: 0
+          sign: 3
+          comboSign: 0
+          state:
+            actions:
+            - rid: 3809657646237351950
+          disableBlinking: 0
+          customTransitionTime: 0
+          transitionTime: 0
+          enableLockMenuItem: 0
+          lockMenuItem: 
+          enableExclusiveTag: 0
+          exclusiveTag: 
+          enableWeight: 0
+        - version: 1
+          hand: 0
+          sign: 4
+          comboSign: 0
+          state:
+            actions:
+            - rid: 3809657646237351951
+          disableBlinking: 0
+          customTransitionTime: 0
+          transitionTime: 0
+          enableLockMenuItem: 0
+          lockMenuItem: 
+          enableExclusiveTag: 0
+          exclusiveTag: 
+          enableWeight: 0
+        - version: 1
+          hand: 0
+          sign: 5
+          comboSign: 0
+          state:
+            actions:
+            - rid: 3809657646237351952
+          disableBlinking: 0
+          customTransitionTime: 0
+          transitionTime: 0
+          enableLockMenuItem: 0
+          lockMenuItem: 
+          enableExclusiveTag: 0
+          exclusiveTag: 
+          enableWeight: 0
+        - version: 1
+          hand: 0
+          sign: 6
+          comboSign: 0
+          state:
+            actions:
+            - rid: 3809657646237351953
+          disableBlinking: 0
+          customTransitionTime: 0
+          transitionTime: 0
+          enableLockMenuItem: 0
+          lockMenuItem: 
+          enableExclusiveTag: 0
+          exclusiveTag: 
+          enableWeight: 0
+        - version: 1
+          hand: 0
+          sign: 7
+          comboSign: 0
+          state:
+            actions:
+            - rid: 3809657646237351954
+          disableBlinking: 0
+          customTransitionTime: 0
+          transitionTime: 0
+          enableLockMenuItem: 0
+          lockMenuItem: 
+          enableExclusiveTag: 0
+          exclusiveTag: 
+          enableWeight: 0
+    - rid: 3809657646237351947
+      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 0
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        clip:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 88006a05e2f7cfe4ea70f8e3dc8359f1|Assets/The Bestbois/Public/Avatars/Bestboi
+            Chibi/Animations/Controllers/Anims/Facial expressions/EM CloseEyes.anim
+          objRef: {fileID: 7400000, guid: 88006a05e2f7cfe4ea70f8e3dc8359f1, type: 2}
+    - rid: 3809657646237351948
+      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 0
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        clip:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 05190725a08839440b4168cab826132f|Assets/The Bestbois/Public/Avatars/Bestboi
+            Chibi/Animations/Controllers/Anims/Facial expressions/EM BigBlep.anim
+          objRef: {fileID: 7400000, guid: 05190725a08839440b4168cab826132f, type: 2}
+    - rid: 3809657646237351949
+      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 0
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        clip:
+          version: 1
+          fileID: 0
+          guid: 
+          id: c7fb31978d55fe94ea53f8261a7f7b7f|Assets/The Bestbois/Public/Avatars/Bestboi
+            Chibi/Animations/Controllers/Anims/Facial expressions/EM Shock.anim
+          objRef: {fileID: 7400000, guid: c7fb31978d55fe94ea53f8261a7f7b7f, type: 2}
+    - rid: 3809657646237351950
+      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 0
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        clip:
+          version: 1
+          fileID: 0
+          guid: 
+          id: f7aafc0c83c70fc478f4ebee4c73095f|Assets/The Bestbois/Public/Avatars/Bestboi
+            Chibi/Animations/Controllers/Anims/Facial expressions/EM Squint.anim
+          objRef: {fileID: 7400000, guid: f7aafc0c83c70fc478f4ebee4c73095f, type: 2}
+    - rid: 3809657646237351951
+      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 0
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        clip:
+          version: 1
+          fileID: 0
+          guid: 
+          id: acb682e9a9459934786a5daffdca90d6|Assets/The Bestbois/Public/Avatars/Bestboi
+            Chibi/Animations/Controllers/Anims/Facial expressions/EM Sad.anim
+          objRef: {fileID: 7400000, guid: acb682e9a9459934786a5daffdca90d6, type: 2}
+    - rid: 3809657646237351952
+      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 0
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        clip:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 1d37f6a0109f713468cbdbeb6c7f582a|Assets/The Bestbois/Public/Avatars/Bestboi
+            Chibi/Animations/Controllers/Anims/Facial expressions/EM Angry.anim
+          objRef: {fileID: 7400000, guid: 1d37f6a0109f713468cbdbeb6c7f582a, type: 2}
+    - rid: 3809657646237351953
+      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 0
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        clip:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 5ad659bce842a8b479a77a3625bb5c8b|Assets/The Bestbois/Public/Avatars/Bestboi
+            Chibi/Animations/Controllers/Anims/Facial expressions/EM Smug.anim
+          objRef: {fileID: 7400000, guid: 5ad659bce842a8b479a77a3625bb5c8b, type: 2}
+    - rid: 3809657646237351954
+      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 0
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        clip:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 754088091f72e5244b5908edfbd73718|Assets/The Bestbois/Public/Avatars/Bestboi
+            Chibi/Animations/Controllers/Anims/Facial expressions/EM Smiling.anim
+          objRef: {fileID: 7400000, guid: 754088091f72e5244b5908edfbd73718, type: 2}
 --- !u!1 &2046218335
 GameObject:
   m_ObjectHideFlags: 0
@@ -2903,6 +649,187 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 8.66, y: -170.161, z: 0.686}
+--- !u!1001 &283011069546876559
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1118354448}
+    m_Modifications:
+    - target: {fileID: 2188616561570406442, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+      propertyPath: m_Name
+      value: Tailbags and goggles
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151160046836834154, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151160046836834154, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151160046836834154, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151160046836834154, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151160046836834154, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151160046836834154, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151160046836834154, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151160046836834154, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151160046836834154, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151160046836834154, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 13c88406bfb0339fea2536e00e2bc6f9, type: 3}
+--- !u!1001 &2182051204860002426
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_head.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_footL.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_footR.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_handL.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_handR.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_torso.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_fingerRingL.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_fingerRingR.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_fingerIndexL.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_fingerIndexR.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_fingerMiddleL.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1505001662921724639, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: collider_fingerMiddleR.transform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 1652546473285893680, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: rootTransform
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4596657960010998860, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: content
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4596657960010998860, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: managedReferences[-2]
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7690833097614523119, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      propertyPath: m_Name
+      value: BestBoi Chibi PC
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 4596657960010998860, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 7057285033300664405, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 848489262}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7690833097614523119, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1970355361}
+  m_SourcePrefab: {fileID: 100100000, guid: 0fcb53df7791e07e4a6fae79289dfd8f, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -2910,5 +837,4 @@ SceneRoots:
   - {fileID: 1650393200}
   - {fileID: 1223657322}
   - {fileID: 2046218338}
-  - {fileID: 389331475}
-  - {fileID: 1480106605}
+  - {fileID: 2182051204860002426}

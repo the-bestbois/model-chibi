@@ -9,7 +9,7 @@ AvatarMask:
   m_Name: earmask
   m_Mask: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
   m_Elements:
-  - m_Path: 
+  - m_Path:
     m_Weight: 1
   - m_Path: Armature
     m_Weight: 0
@@ -66,28 +66,28 @@ AvatarMask:
     m_Weight: 0
   - m_Path: Armature/Hips/Spine/Chest/Neck/Head
     m_Weight: 0
-  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root
     m_Weight: 0
-  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot/L Ear
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root/L Ear
     m_Weight: 1
-  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot/L Ear/L Ear.001
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root/L Ear/L Ear.001
     m_Weight: 1
-  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot/L Ear/L Ear.001/L Ear.002
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root/L Ear/L Ear.001/L Ear.002
     m_Weight: 1
-  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot/L Ear/L Ear.001/L Ear.002/L
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root/L Ear/L Ear.001/L Ear.002/L
       Ear.003
     m_Weight: 1
   - m_Path: Armature/Hips/Spine/Chest/Neck/Head/L Eye
     m_Weight: 0
-  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root
     m_Weight: 0
-  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot/R Ear
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root/R Ear
     m_Weight: 1
-  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot/R Ear/R Ear.001
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root/R Ear/R Ear.001
     m_Weight: 1
-  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot/R Ear/R Ear.001/R Ear.002
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root/R Ear/R Ear.001/R Ear.002
     m_Weight: 1
-  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot/R Ear/R Ear.001/R Ear.002/R
+  - m_Path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root/R Ear/R Ear.001/R Ear.002/R
       Ear.003
     m_Weight: 1
   - m_Path: Armature/Hips/Spine/Chest/Neck/Head/R Eye

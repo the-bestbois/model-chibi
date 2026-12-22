@@ -29,7 +29,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot/R Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root/R Ear
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -45,7 +45,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot/L Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root/L Ear
   m_PositionCurves: []
   m_ScaleCurves: []
   m_FloatCurves: []
@@ -109,7 +109,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.x
-    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot/R Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root/R Ear
     classID: 4
     script: {fileID: 0}
   - curve:
@@ -128,7 +128,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.y
-    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot/R Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root/R Ear
     classID: 4
     script: {fileID: 0}
   - curve:
@@ -147,7 +147,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.z
-    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot/R Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root/R Ear
     classID: 4
     script: {fileID: 0}
   - curve:
@@ -166,7 +166,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.x
-    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot/L Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root/L Ear
     classID: 4
     script: {fileID: 0}
   - curve:
@@ -185,7 +185,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.y
-    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot/L Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root/L Ear
     classID: 4
     script: {fileID: 0}
   - curve:
@@ -204,7 +204,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: localEulerAnglesRaw.z
-    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot/L Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root/L Ear
     classID: 4
     script: {fileID: 0}
   m_EulerEditorCurves:
@@ -215,7 +215,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.z
-    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot/L Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root/L Ear
     classID: 4
     script: {fileID: 0}
   - curve:
@@ -225,7 +225,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.y
-    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot/L Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root/L Ear
     classID: 4
     script: {fileID: 0}
   - curve:
@@ -235,7 +235,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.x
-    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear Rot/L Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/L Ear root/L Ear
     classID: 4
     script: {fileID: 0}
   - curve:
@@ -245,7 +245,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.x
-    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot/R Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root/R Ear
     classID: 4
     script: {fileID: 0}
   - curve:
@@ -255,7 +255,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.y
-    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot/R Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root/R Ear
     classID: 4
     script: {fileID: 0}
   - curve:
@@ -265,7 +265,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_LocalEulerAngles.z
-    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear Rot/R Ear
+    path: Armature/Hips/Spine/Chest/Neck/Head/R Ear root/R Ear
     classID: 4
     script: {fileID: 0}
   m_HasGenericRootTransform: 0
