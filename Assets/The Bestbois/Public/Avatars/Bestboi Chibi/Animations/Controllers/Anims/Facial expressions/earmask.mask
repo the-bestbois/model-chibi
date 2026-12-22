@@ -123,17 +123,17 @@ AvatarMask:
   - m_Path: Armature/Hips/Spine/Chest/R Shoulder/R Arm/R Arm.001/R Hand/R Thumb/R
       Thumb.001
     m_Weight: 0
-  - m_Path: Armature/Hips/Tail Rot
+  - m_Path: Armature/Hips/Tail root
     m_Weight: 0
-  - m_Path: Armature/Hips/Tail Rot/Tail
+  - m_Path: Armature/Hips/Tail root/Tail
     m_Weight: 0
-  - m_Path: Armature/Hips/Tail Rot/Tail/Tail.001
+  - m_Path: Armature/Hips/Tail root/Tail/Tail.001
     m_Weight: 0
-  - m_Path: Armature/Hips/Tail Rot/Tail/Tail.001/Tail.002
+  - m_Path: Armature/Hips/Tail root/Tail/Tail.001/Tail.002
     m_Weight: 0
-  - m_Path: Armature/Hips/Tail Rot/Tail/Tail.001/Tail.002/Tail.003
+  - m_Path: Armature/Hips/Tail root/Tail/Tail.001/Tail.002/Tail.003
     m_Weight: 0
-  - m_Path: Armature/Hips/Tail Rot/Tail/Tail.001/Tail.002/Tail.003/Tail.004
+  - m_Path: Armature/Hips/Tail root/Tail/Tail.001/Tail.002/Tail.003/Tail.004
     m_Weight: 0
   - m_Path: Body
     m_Weight: 0
