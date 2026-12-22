@@ -59,14 +59,24 @@ Additionally, you will need to add the following repositories to VCC/ALCOM:
 
 
 ### Installation
+#### Personal use
+
+1. Download the unitypackage file from the latest version in our [releases](https://github.com/the-bestbois/model-chibi/releases) page
+2. Open VCC/ALCOM and create a new avatars project
+3. Click on "manage"
+4. Add the required packages listed above
+5. Open the project
+6. Import the unitypackage file
+
+#### Development
 
 1. Clone the repo
 ```sh
 git clone https://github.com/the-bestbois/model-chibi.git
 ```
-3. Open VCC/ALCOM and add the cloned repo as an existing project
-4. Click on "manage"
-5. Add the required packages listed above
+2. Open VCC/ALCOM and add the cloned repo as an existing project
+3. Click on "manage"
+4. Add the required packages listed above
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -76,11 +86,12 @@ git clone https://github.com/the-bestbois/model-chibi.git
 - [x] Reorganize file structure to match the asset manager
 - [x] Remove GoGoLoco
 - [x] Remove broken scripts
-- [ ] Remove big files (PSDs, etc)
+- [x] Remove big files (PSDs, etc)
 - [x] Simplify setup scene
-- [-] Fix and improve action layer
-- [ ] Make gestures more modular
-- [ ] Make face tracking components modular
+- [x] Fix and improve action layer
+- [x] Fix broken gestures
+- [x] Make gestures modular
+- [ ] Face tracking support
 
 See the [open issues](https://github.com/the-bestbois/model-chibi/issues) for a full list of proposed features (and known issues).
 
