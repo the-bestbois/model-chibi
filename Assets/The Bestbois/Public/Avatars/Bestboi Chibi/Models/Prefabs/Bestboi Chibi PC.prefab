@@ -2082,9 +2082,9 @@ MonoBehaviour:
     isMirrored: 1
     state: 1
     transform: {fileID: 0}
-    radius: 0.01196947
+    radius: 0.0013787795
     height: 0
-    position: {x: -1.110223e-16, y: 0.00964659, z: 0.000000002328306}
+    position: {x: -1.1969592e-16, y: 0.0010448381, z: 0.00010390892}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_torso:
     isMirrored: 1
@@ -2106,9 +2106,9 @@ MonoBehaviour:
     isMirrored: 1
     state: 1
     transform: {fileID: 0}
-    radius: 0.0060616154
+    radius: 0.0007261116
     height: 0
-    position: {x: -0.00025999427, y: -0.0054229633, z: 0.0034722805}
+    position: {x: 4.3679504e-11, y: -0.0006718687, z: 0.00063064793}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_handR:
     isMirrored: 1
@@ -2122,29 +2122,29 @@ MonoBehaviour:
     isMirrored: 1
     state: 1
     transform: {fileID: 0}
-    radius: 0.0046095625
-    height: 0.015698195
-    position: {x: 0.0002203324, y: 0.006547839, z: -0.0004330933}
+    radius: 0.00041751377
+    height: 0.0012030369
+    position: {x: 0.00004588043, y: 0.00095188123, z: -0.0000984028}
     rotation: {x: 0.2582882, y: 0, z: -0.66100043, w: 0.7045322}
   collider_fingerIndexL:
     isMirrored: 1
     state: 1
     transform: {fileID: 0}
-    radius: 0.00228166
-    height: 0.0081235
+    radius: 0.00035877276
+    height: 0.000681708
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerMiddleL:
     isMirrored: 1
     state: 1
     transform: {fileID: 0}
-    radius: 0.00228166
-    height: 0.008292
+    radius: 0.00033215986
+    height: 0.000681708
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerRingL:
     isMirrored: 1
-    state: 1
+    state: 2
     transform: {fileID: 0}
     radius: 0.00228166
     height: 0.00840548
@@ -2152,10 +2152,10 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerLittleL:
     isMirrored: 1
-    state: 2
+    state: 1
     transform: {fileID: 0}
-    radius: 0
-    height: 0
+    radius: 0.0003321599
+    height: 0.0006582875
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerIndexR:
