@@ -2709,7 +2709,7 @@ Material:
     - _OutlineDstBlendAlpha: 0
     - _OutlineEmission: 0
     - _OutlineEmissionAnimated: 0
-    - _OutlineExpansionMode: 2
+    - _OutlineExpansionMode: 1
     - _OutlineFadeDistanceAnimated: 0
     - _OutlineFixWidth: 0.5
     - _OutlineFixedSize: 1
@@ -3680,7 +3680,7 @@ Material:
     - g_start_hextile: 0
     - m_AudioLinkCategory: 0
     - m_LockingInfo: 0
-    - m_OutlineCategory: 0
+    - m_OutlineCategory: 1
     - m_ParallaxMap: 0
     - m_Patreon: 0
     - m_PostProcessing: 0
