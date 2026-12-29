@@ -2144,10 +2144,10 @@ MonoBehaviour:
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerRingL:
     isMirrored: 1
-    state: 2
+    state: 1
     transform: {fileID: 0}
-    radius: 0.00228166
-    height: 0.00840548
+    radius: 0.0007261116
+    height: 0
     position: {x: 0, y: 0, z: 0}
     rotation: {x: 0, y: 0, z: 0, w: 1}
   collider_fingerLittleL:
